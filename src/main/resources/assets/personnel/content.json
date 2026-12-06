@@ -1,0 +1,4966 @@
+{
+ "topics": {
+  "pm": {
+   "name": "Performance management",
+   "rule": "A continuous process of identifying, measuring and developing the performance of individuals and teams, aligned with the organisation's strategic goals (Aguinis & Pierce, 2008). It has a development purpose and a management purpose, and matters to the organisation and to the individual.",
+   "src": "HRM Lecture 5",
+   "on": [
+    "dawn",
+    "sleep",
+    "mine:stone",
+    "mine:dirt",
+    "mine:grass_block",
+    "mine:sand",
+    "mine:gravel",
+    "mine:log",
+    "mine:cobblestone",
+    "mine:netherrack"
+   ]
+  },
+  "smart": {
+   "name": "SMART objectives",
+   "rule": "Targets set in performance management interviews should be Specific (state the result), Measurable (how much), Attainable (not too tough or too easy), Relevant (to what's to be achieved) and Timely (deadlines and milestones).",
+   "src": "HRM Lecture 5",
+   "on": [
+    "mine:stone",
+    "mine:dirt",
+    "mine:grass_block",
+    "mine:sand",
+    "mine:gravel",
+    "mine:log",
+    "mine:cobblestone",
+    "mine:netherrack",
+    "dawn"
+   ]
+  },
+  "appraisal": {
+   "name": "Appraisal & 360° feedback",
+   "rule": "Appraisal is the systematic evaluation of an individual's performance on the job and potential for development. It reviews work behaviour, informs promotion and pay decisions, and is part of career planning. 360-degree feedback gathers ratings from many sources. Netflix uses the Keeper Test.",
+   "src": "HRM Lecture 5",
+   "on": [
+    "kill:zombie",
+    "kill:husk",
+    "kill:drowned",
+    "kill:skeleton",
+    "kill:stray",
+    "kill:bogged",
+    "kill:zombie_villager",
+    "kill:spider",
+    "kill:cave_spider",
+    "sleep"
+   ]
+  },
+  "methods": {
+   "name": "Methods of appraisal",
+   "rule": "Attribute approach (traits, e.g. a graphic rating scale), comparative approach (ranking, forced distribution), behavioural approach (critical incident method) and results approach (management by objectives). Plus the limitations of appraisal and Deloitte's project-by-project feedback.",
+   "src": "HRM Lecture 5",
+   "on": [
+    "kill:zombie",
+    "kill:husk",
+    "kill:drowned",
+    "kill:skeleton",
+    "kill:stray",
+    "kill:bogged",
+    "kill:zombie_villager",
+    "kill:creeper",
+    "kill:slime"
+   ]
+  },
+  "reward": {
+   "name": "Reward management",
+   "rule": "Rewarding people fairly, equitably and consistently in line with their value to the organisation, to help it achieve its strategic goals (Armstrong, 2006). How do we value people, and how do we reward them on that value? Reward systems attract, retain and motivate staff.",
+   "src": "HRM Lecture 7",
+   "on": [
+    "mine:*_ore",
+    "mine:ancient_debris",
+    "mine:emerald_ore",
+    "dawn"
+   ]
+  },
+  "pay": {
+   "name": "Setting base pay",
+   "rule": "Two broad ways to set base pay: market rate analysis looks outward at what similar jobs get in the industry; job evaluation looks inward at the relative value of jobs (analytical: points-based and job matching; non-analytical: HR ranks jobs by subjective judgement).",
+   "src": "HRM Lecture 7",
+   "on": [
+    "mine:*_ore",
+    "mine:ancient_debris"
+   ]
+  },
+  "prp": {
+   "name": "Performance-related pay",
+   "rule": "PRP links individual reward to performance, assuming money linked to performance motivates. It is merit-based (a superior's judgement) or goal-based (agreed or imposed objectives). It suits jobs where individual performance can be measured and the person controls the outcome.",
+   "src": "HRM Lecture 7",
+   "on": [
+    "mine:*_ore",
+    "mine:ancient_debris",
+    "kill:pillager",
+    "kill:vindicator",
+    "kill:evoker"
+   ]
+  },
+  "emotional": {
+   "name": "Emotional labour",
+   "rule": "The management of feeling to create a publicly observable facial and bodily display, sold for a wage. Surface vs deep acting, the three factors of high-EL jobs, how employers manage EL, why it matters, and its positive and negative experiences.",
+   "src": "HRM Lecture 8",
+   "on": [
+    "lowhp",
+    "death",
+    "kill:creeper",
+    "kill:witch",
+    "kill:phantom"
+   ]
+  },
+  "aesthetic": {
+   "name": "Aesthetic labour & lookism",
+   "rule": "Employers mobilise, develop and commodify the embodied capacities and attributes workers bring (style, accent, attractiveness) into 'skills' that produce a style of service. The lookism debate, its advocates and critics, and the Equality Act 2010.",
+   "src": "HRM Lecture 8",
+   "on": [
+    "kill:enderman",
+    "kill:witch",
+    "dim:the_end",
+    "biome:*"
+   ]
+  },
+  "global": {
+   "name": "Globalisation & IHRM",
+   "rule": "Globalisation is international economic integration, driven by technology (transport and ICTs) and government action (liberalisation). IHRM is how multinational companies manage people across international boundaries, not just expatriates, and it brings its own complexities.",
+   "src": "HRM Lecture 10",
+   "on": [
+    "biome:*",
+    "dim:overworld",
+    "dim:the_nether"
+   ]
+  },
+  "staffing": {
+   "name": "Ethnocentric, polycentric, geocentric",
+   "rule": "Three approaches to structuring international organisations. Ethnocentric: home-country HR practices in subsidiaries. Polycentric: follow local practice and employ locals. Geocentric: hire the right person from anywhere, building an internationalised management cadre.",
+   "src": "HRM Lecture 10",
+   "on": [
+    "biome:*",
+    "dim:the_nether",
+    "dim:the_end"
+   ]
+  },
+  "intl": {
+   "name": "International HR challenges",
+   "rule": "HR limitations in international organisations: ethics and CSR, pay and benefits, trade unions, and training and development. Global diversity in HRM practice comes from institutional and cultural variations.",
+   "src": "HRM Lecture 10",
+   "on": [
+    "biome:*",
+    "kill:piglin",
+    "kill:zombified_piglin",
+    "kill:blaze",
+    "kill:ghast",
+    "kill:wither_skeleton"
+   ]
+  }
+ },
+ "terms": {
+  "pm": {
+   "names": [
+    "performance management"
+   ],
+   "def": "a continuous process of identifying, measuring and developing the performance of individuals and teams, aligned with the organisation's strategic goals (Aguinis & Pierce, 2008)."
+  },
+  "dev_purpose": {
+   "names": [
+    "development purpose"
+   ],
+   "def": "the half of performance management about improving performance: development needs, training opportunities and action plans."
+  },
+  "mgmt_purpose": {
+   "names": [
+    "management purpose"
+   ],
+   "def": "the half of performance management about decisions on pay rises, bonuses, promotions, careers and responsibilities."
+  },
+  "smart": {
+   "names": [
+    "smart",
+    "smart objectives"
+   ],
+   "def": "Specific, Measurable, Attainable, Relevant, Timely: how individual targets are set."
+  },
+  "appraisal": {
+   "names": [
+    "appraisal",
+    "performance appraisal"
+   ],
+   "def": "the systematic evaluation of an individual's performance on the job and potential for development."
+  },
+  "360": {
+   "names": [
+    "360 degree feedback",
+    "360 feedback",
+    "multi rater"
+   ],
+   "def": "appraisal that collects data from a variety of sources, to overcome the drawbacks of line-manager-only systems."
+  },
+  "keeper": {
+   "names": [
+    "keeper test"
+   ],
+   "def": "Netflix: would the company fight to keep this person if they left tomorrow? If not, Netflix parts ways."
+  },
+  "attribute": {
+   "names": [
+    "attribute approach"
+   ],
+   "def": "appraising how far people have traits (initiative, leadership…) seen as key to the company's success."
+  },
+  "grs": {
+   "names": [
+    "graphic rating scale",
+    "graphic rating"
+   ],
+   "def": "an attribute-approach tool: rate the person on a set of traits."
+  },
+  "comparative": {
+   "names": [
+    "comparative approach"
+   ],
+   "def": "appraising by comparing an individual's performance with that of others."
+  },
+  "ranking": {
+   "names": [
+    "ranking"
+   ],
+   "def": "a comparative method: putting people in order of performance."
+  },
+  "forced": {
+   "names": [
+    "forced distribution",
+    "forced ranking"
+   ],
+   "def": "a comparative method: predetermined percentages of ratees are put into each performance category."
+  },
+  "behavioural": {
+   "names": [
+    "behavioural approach"
+   ],
+   "def": "appraising the behaviours an employee must show to be effective, linked to the organisation's desired results."
+  },
+  "cim": {
+   "names": [
+    "critical incident",
+    "critical incidents"
+   ],
+   "def": "a behavioural method: the manager logs good and bad examples of work behaviour and discusses them every 6 months."
+  },
+  "results": {
+   "names": [
+    "results approach"
+   ],
+   "def": "appraising against results, e.g. management by objectives."
+  },
+  "mbo": {
+   "names": [
+    "management by objectives",
+    "mbo"
+   ],
+   "def": "a results method: management sets specific measurable goals with the employee and discusses progress towards them."
+  },
+  "reward_mgmt": {
+   "names": [
+    "reward management"
+   ],
+   "def": "strategies and policies to reward people fairly, equitably and consistently in line with their value to the organisation (Armstrong, 2006)."
+  },
+  "market": {
+   "names": [
+    "market rate",
+    "market rates",
+    "market rate analysis"
+   ],
+   "def": "setting pay by what's usually offered for a similar job in the industry (external)."
+  },
+  "job_eval": {
+   "names": [
+    "job evaluation"
+   ],
+   "def": "a systematic way of deciding the relative importance of different jobs (internal)."
+  },
+  "analytical": {
+   "names": [
+    "analytical"
+   ],
+   "def": "job evaluation that breaks jobs down: points-based systems and job matching."
+  },
+  "non_analytical": {
+   "names": [
+    "non analytical"
+   ],
+   "def": "job evaluation where HR ranks jobs by subjective judgement."
+  },
+  "points": {
+   "names": [
+    "points based",
+    "points system"
+   ],
+   "def": "analytical job evaluation: break a job into key factors and give points for each."
+  },
+  "job_matching": {
+   "names": [
+    "job matching"
+   ],
+   "def": "analytical job evaluation: match the content of a role to generic role profiles."
+  },
+  "prp": {
+   "names": [
+    "performance related pay",
+    "prp"
+   ],
+   "def": "linking individual reward to performance, assuming financial reward motivates."
+  },
+  "merit": {
+   "names": [
+    "merit based",
+    "merit"
+   ],
+   "def": "PRP where a superior judges the subordinate's performance (usually yearly, at appraisal)."
+  },
+  "goal_based": {
+   "names": [
+    "goal based"
+   ],
+   "def": "PRP where reward depends on meeting specific agreed (or imposed) objectives."
+  },
+  "el": {
+   "names": [
+    "emotional labour",
+    "emotional labor"
+   ],
+   "def": "the management of feeling to create a publicly observable facial and bodily display, sold for a wage."
+  },
+  "surface": {
+   "names": [
+    "surface acting"
+   ],
+   "def": "changing outward expressions and faking or suppressing emotions to follow the emotion 'rules'."
+  },
+  "deep": {
+   "names": [
+    "deep acting"
+   ],
+   "def": "trying to actually feel the emotions the rules ask for."
+  },
+  "al": {
+   "names": [
+    "aesthetic labour",
+    "aesthetic labor"
+   ],
+   "def": "workers' embodied capacities and attributes, developed and commodified by employers to produce a 'style' of service."
+  },
+  "lookism": {
+   "names": [
+    "lookism"
+   ],
+   "def": "employment discrimination centred on employee appearance."
+  },
+  "hybrid": {
+   "names": [
+    "hybrid workers",
+    "hybrid worker"
+   ],
+   "def": "worker-consumers: staff hired because they'll buy into the brand."
+  },
+  "equality": {
+   "names": [
+    "equality act"
+   ],
+   "def": "the Equality Act 2010, which aims to stop appearance-based discrimination like this."
+  },
+  "globalisation": {
+   "names": [
+    "globalisation",
+    "globalization",
+    "internationalisation"
+   ],
+   "def": "a process of international economic integration: buying and selling across the world easily."
+  },
+  "ihrm": {
+   "names": [
+    "ihrm",
+    "international hrm",
+    "international human resource management"
+   ],
+   "def": "how multinational companies manage people across international boundaries."
+  },
+  "mnc": {
+   "names": [
+    "multinational",
+    "mnc",
+    "mncs"
+   ],
+   "def": "a multinational company: operates across national boundaries."
+  },
+  "expat": {
+   "names": [
+    "expatriate",
+    "expatriates",
+    "expat",
+    "expats"
+   ],
+   "def": "an employee sent to work in another country."
+  },
+  "ethno": {
+   "names": [
+    "ethnocentric"
+   ],
+   "def": "using home-country HR practices and policies in foreign subsidiaries."
+  },
+  "poly": {
+   "names": [
+    "polycentric"
+   ],
+   "def": "following the practices of the host country and employing locals."
+  },
+  "geo": {
+   "names": [
+    "geocentric"
+   ],
+   "def": "hiring the right person from anywhere, so management becomes internationalised."
+  },
+  "ict": {
+   "names": [
+    "icts",
+    "ict",
+    "information and communication technologies"
+   ],
+   "def": "information and communication technologies: with transport, the two technology drivers of globalisation."
+  },
+  "liberalisation": {
+   "names": [
+    "liberalisation",
+    "liberalization"
+   ],
+   "def": "opening up global trade and economic systems: a government driver of globalisation."
+  },
+  "csr": {
+   "names": [
+    "corporate social responsibility",
+    "csr"
+   ],
+   "def": "a firm's ethical responsibilities; standards vary across countries and cultures."
+  },
+  "collective": {
+   "names": [
+    "collective bargaining"
+   ],
+   "def": "unions negotiating pay and conditions for workers; harder across different labour laws."
+  },
+  "institutional": {
+   "names": [
+    "institutional variations",
+    "institutional"
+   ],
+   "def": "differences in labour law, tax, employment regulation, wages and cost of living."
+  },
+  "cultural": {
+   "names": [
+    "cultural variations",
+    "cultural"
+   ],
+   "def": "differences in values, norms and beliefs that shape management, motivation and communication."
+  }
+ },
+ "challenges": [
+  {
+   "id": "pm_def",
+   "topic": "pm",
+   "level": 1,
+   "ask": "How do Aguinis & Pierce (2008) define performance management? Give the gist.",
+   "need": [
+    {
+     "idea": "a continuous process",
+     "any": [
+      "continuous",
+      "ongoing",
+      "continual",
+      "constant"
+     ]
+    },
+    {
+     "idea": "identifying, measuring and developing performance",
+     "any": [
+      "identify",
+      "identifying",
+      "measure",
+      "measuring",
+      "develop",
+      "developing"
+     ]
+    },
+    {
+     "idea": "aligned with the organisation's strategic goals",
+     "any": [
+      "strategic",
+      "strategy",
+      "goals",
+      "aligned",
+      "align",
+      "aims of the organisation",
+      "organisation's goals"
+     ]
+    }
+   ],
+   "answer": "A continuous process of identifying, measuring and developing the performance of individuals and teams, and aligning it with the strategic goals of the organisation.",
+   "src": "HRM Lecture 5",
+   "hint": "Three parts: how often it happens, what it does to performance, and what it lines performance up with.",
+   "cloze": "Performance management is a [continuous] process of identifying, measuring and developing performance, aligned with strategic goals.",
+   "next": [
+    "pm_two"
+   ]
+  },
+  {
+   "id": "pm_two",
+   "topic": "pm",
+   "level": 1,
+   "ask": "Performance management has two purposes. Name them.",
+   "need": [
+    {
+     "idea": "development purpose",
+     "any": [
+      "development",
+      "developmental",
+      "develop"
+     ]
+    },
+    {
+     "idea": "management purpose",
+     "any": [
+      "management",
+      "managerial",
+      "administrative"
+     ]
+    }
+   ],
+   "answer": "A development purpose and a management purpose.",
+   "src": "HRM Lecture 5",
+   "hint": "One is about growing the person, the other is about decisions made about them.",
+   "next": [
+    "pm_devp",
+    "pm_mgmtp"
+   ]
+  },
+  {
+   "id": "pm_devp",
+   "topic": "pm",
+   "level": 2,
+   "ask": "What does the development purpose of performance management involve?",
+   "need": [
+    {
+     "idea": "improving performance",
+     "any": [
+      "improve",
+      "improving",
+      "improvement",
+      "better"
+     ]
+    },
+    {
+     "idea": "discussing development needs",
+     "any": [
+      "development needs",
+      "needs",
+      "discuss"
+     ]
+    },
+    {
+     "idea": "identifying training opportunities",
+     "any": [
+      "training",
+      "train"
+     ]
+    },
+    {
+     "idea": "planning action",
+     "any": [
+      "action",
+      "plan",
+      "planning"
+     ]
+    }
+   ],
+   "answer": "Improving performance by discussing development needs, identifying training opportunities and planning action.",
+   "src": "HRM Lecture 5",
+   "min": 2,
+   "extra": [
+    "pay rises",
+    "promotions"
+   ],
+   "traps": [
+    {
+     "any": [
+      "pay rise",
+      "bonus",
+      "bonuses",
+      "promotion",
+      "promotions"
+     ],
+     "why": "Pay rises, bonuses and promotions are the management purpose. The development purpose is about improving performance: needs, training and action plans.",
+     "skill": "purposes"
+    }
+   ]
+  },
+  {
+   "id": "pm_mgmtp",
+   "topic": "pm",
+   "level": 2,
+   "ask": "Give two kinds of decision the management purpose of performance management is used for.",
+   "need": [
+    {
+     "idea": "pay rises",
+     "any": [
+      "pay",
+      "pay rise",
+      "salary",
+      "raise"
+     ]
+    },
+    {
+     "idea": "bonuses",
+     "any": [
+      "bonus",
+      "bonuses"
+     ]
+    },
+    {
+     "idea": "promotions",
+     "any": [
+      "promotion",
+      "promote",
+      "promotions"
+     ]
+    },
+    {
+     "idea": "careers",
+     "any": [
+      "career",
+      "careers"
+     ]
+    },
+    {
+     "idea": "work responsibilities",
+     "any": [
+      "responsibilities",
+      "responsibility",
+      "duties"
+     ]
+    }
+   ],
+   "answer": "Decisions about pay rises, bonuses, promotions, careers and work responsibilities.",
+   "src": "HRM Lecture 5",
+   "min": 2,
+   "traps": [
+    {
+     "any": [
+      "training"
+     ],
+     "why": "Training opportunities belong to the development purpose. The management purpose is about decisions: pay, bonuses, promotions, careers, responsibilities.",
+     "skill": "purposes"
+    }
+   ]
+  },
+  {
+   "id": "pm_mgmt_id",
+   "topic": "pm",
+   "level": 2,
+   "ask": "A manager uses this year's review to decide who gets a bonus and who is promoted. Which purpose of performance management is that?",
+   "need": [
+    [
+     "management",
+     "management purpose",
+     "managerial",
+     "administrative"
+    ]
+   ],
+   "answer": "The management purpose.",
+   "src": "HRM Lecture 5",
+   "apply": "After the review meeting, Sam's boss uses the notes to decide Sam's pay rise. Which purpose of performance management is this serving?",
+   "traps": [
+    {
+     "any": [
+      "development",
+      "developmental"
+     ],
+     "why": "Development is about improving performance through needs, training and action plans. Pay and promotion decisions are the management purpose.",
+     "skill": "purposes",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "pm_dev_id",
+   "topic": "pm",
+   "level": 2,
+   "ask": "In a review, an employee and manager agree which training course will help them improve. Which purpose of performance management is that?",
+   "need": [
+    [
+     "development",
+     "development purpose",
+     "developmental"
+    ]
+   ],
+   "answer": "The development purpose.",
+   "src": "HRM Lecture 5",
+   "apply": "Mia and her line manager spend her review discussing gaps in her skills and booking a training course. Which purpose is this?",
+   "traps": [
+    {
+     "any": [
+      "management",
+      "managerial",
+      "administrative"
+     ],
+     "why": "Management purpose decisions are about pay, bonuses and promotion. Discussing needs and training is the development purpose.",
+     "skill": "purposes",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "pm_org",
+   "topic": "pm",
+   "level": 2,
+   "ask": "Why is performance management important from the organisation's perspective? Give two reasons.",
+   "need": [
+    {
+     "idea": "establishes objectives for teams and individuals",
+     "any": [
+      "objectives",
+      "objective",
+      "targets",
+      "goals"
+     ]
+    },
+    {
+     "idea": "improves performance",
+     "any": [
+      "improve",
+      "improves",
+      "improvement",
+      "performance"
+     ]
+    },
+    {
+     "idea": "holds people to account",
+     "any": [
+      "account",
+      "accountable",
+      "accountability",
+      "responsible"
+     ]
+    }
+   ],
+   "answer": "It establishes objectives for teams and individuals, improves performance, and holds people to account.",
+   "src": "HRM Lecture 5",
+   "min": 2,
+   "hint": "Think targets, results and responsibility.",
+   "next": [
+    "pm_ind"
+   ]
+  },
+  {
+   "id": "pm_ind",
+   "topic": "pm",
+   "level": 2,
+   "ask": "Why is performance management important from the individual's perspective? Give two reasons.",
+   "need": [
+    {
+     "idea": "answers questions like what's expected",
+     "any": [
+      "expected",
+      "expectations",
+      "expect",
+      "questions",
+      "what to achieve",
+      "trying to achieve"
+     ]
+    },
+    {
+     "idea": "improves their performance and productivity",
+     "any": [
+      "productivity",
+      "productive",
+      "improve",
+      "improves",
+      "performance"
+     ]
+    },
+    {
+     "idea": "enhances motivation, satisfaction and commitment",
+     "any": [
+      "motivation",
+      "motivated",
+      "motivate",
+      "satisfaction",
+      "satisfied",
+      "commitment",
+      "committed"
+     ]
+    }
+   ],
+   "answer": "It answers their questions (what's expected and what they're trying to achieve), improves their performance and productivity, and enhances their motivation, satisfaction and commitment.",
+   "src": "HRM Lecture 5",
+   "min": 2
+  },
+  {
+   "id": "smart_s",
+   "topic": "smart",
+   "level": 1,
+   "ask": "In SMART objectives, what does the S stand for?",
+   "need": [
+    [
+     "specific"
+    ]
+   ],
+   "answer": "Specific: clearly state the desired result.",
+   "src": "HRM Lecture 5",
+   "cloze": "A SMART objective is [specific]: it clearly states the desired result.",
+   "next": [
+    "smart_m"
+   ]
+  },
+  {
+   "id": "smart_m",
+   "topic": "smart",
+   "level": 1,
+   "ask": "In SMART objectives, what does the M stand for?",
+   "need": [
+    [
+     "measurable",
+     "measureable"
+    ]
+   ],
+   "answer": "Measurable: it answers 'how much'.",
+   "src": "HRM Lecture 5",
+   "cloze": "A SMART objective is [measurable]: it answers 'how much'.",
+   "next": [
+    "smart_a"
+   ]
+  },
+  {
+   "id": "smart_a",
+   "topic": "smart",
+   "level": 1,
+   "ask": "In SMART objectives, what does the A stand for?",
+   "need": [
+    [
+     "attainable",
+     "achievable"
+    ]
+   ],
+   "answer": "Attainable: not too tough or too easy.",
+   "src": "HRM Lecture 5",
+   "cloze": "A SMART objective is [attainable]: not too tough or too easy.",
+   "next": [
+    "smart_r"
+   ]
+  },
+  {
+   "id": "smart_r",
+   "topic": "smart",
+   "level": 1,
+   "ask": "In SMART objectives, what does the R stand for?",
+   "need": [
+    [
+     "relevant"
+    ]
+   ],
+   "answer": "Relevant: to what's to be achieved.",
+   "src": "HRM Lecture 5",
+   "cloze": "A SMART objective is [relevant] to what's to be achieved.",
+   "next": [
+    "smart_t"
+   ]
+  },
+  {
+   "id": "smart_t",
+   "topic": "smart",
+   "level": 1,
+   "ask": "In SMART objectives, what does the T stand for?",
+   "need": [
+    [
+     "timely",
+     "time bound",
+     "timebound",
+     "time based"
+    ]
+   ],
+   "answer": "Timely: it reflects deadlines and milestones.",
+   "src": "HRM Lecture 5",
+   "cloze": "A SMART objective is [timely]: it reflects deadlines and milestones.",
+   "next": [
+    "smart_all"
+   ]
+  },
+  {
+   "id": "smart_all",
+   "topic": "smart",
+   "level": 2,
+   "ask": "Spell out all five words of SMART, in order.",
+   "need": [
+    [
+     "specific"
+    ],
+    [
+     "measurable",
+     "measureable"
+    ],
+    [
+     "attainable",
+     "achievable"
+    ],
+    [
+     "relevant"
+    ],
+    [
+     "timely",
+     "time bound",
+     "timebound"
+    ]
+   ],
+   "answer": "Specific, Measurable, Attainable, Relevant, Timely.",
+   "src": "HRM Lecture 5",
+   "order": true
+  },
+  {
+   "id": "smart_when",
+   "topic": "smart",
+   "level": 2,
+   "ask": "When are SMART targets usually set, according to Lecture 5?",
+   "need": [
+    {
+     "idea": "in performance management interviews",
+     "any": [
+      "interview",
+      "interviews",
+      "performance management",
+      "review",
+      "appraisal"
+     ]
+    }
+   ],
+   "answer": "Individual targets are set during performance management interviews.",
+   "src": "HRM Lecture 5"
+  },
+  {
+   "id": "smart_attain_why",
+   "topic": "smart",
+   "level": 2,
+   "ask": "What does 'attainable' rule out when setting an objective?",
+   "need": [
+    {
+     "idea": "too tough",
+     "any": [
+      "tough",
+      "hard",
+      "difficult",
+      "impossible"
+     ]
+    },
+    {
+     "idea": "too easy",
+     "any": [
+      "easy"
+     ]
+    }
+   ],
+   "answer": "It shouldn't be too tough or too easy.",
+   "src": "HRM Lecture 5"
+  },
+  {
+   "id": "smart_diag_m",
+   "topic": "smart",
+   "level": 3,
+   "ask": "'Sell more this year.' Which SMART letter does this target fail most clearly? Name the word.",
+   "need": [
+    [
+     "measurable",
+     "measureable",
+     "specific"
+    ]
+   ],
+   "answer": "Measurable (it doesn't say how much); it isn't very specific either.",
+   "src": "HRM Lecture 5",
+   "apply": "A manager sets Leo the target 'do more'. Which SMART word does this break most obviously?"
+  },
+  {
+   "id": "smart_diag_t",
+   "topic": "smart",
+   "level": 3,
+   "ask": "'Sell 40 extra units.' Which SMART word is missing?",
+   "need": [
+    [
+     "timely",
+     "time bound",
+     "timebound",
+     "deadline",
+     "deadlines"
+    ]
+   ],
+   "answer": "Timely: there's no deadline or milestone.",
+   "src": "HRM Lecture 5",
+   "apply": "Priya's objective is 'Answer 200 customer emails.' What's missing to make it SMART?"
+  },
+  {
+   "id": "ap_def",
+   "topic": "appraisal",
+   "level": 1,
+   "ask": "Define performance appraisal.",
+   "need": [
+    {
+     "idea": "systematic evaluation",
+     "any": [
+      "systematic",
+      "evaluation",
+      "evaluate",
+      "assess",
+      "assessment"
+     ]
+    },
+    {
+     "idea": "of performance on the job",
+     "any": [
+      "performance",
+      "job"
+     ]
+    },
+    {
+     "idea": "and potential for development",
+     "any": [
+      "potential",
+      "development",
+      "develop"
+     ]
+    }
+   ],
+   "answer": "The systematic evaluation of an individual with respect to their performance on the job and their potential for development.",
+   "src": "HRM Lecture 5",
+   "min": 2,
+   "hint": "It evaluates two things: what they do now and what they could become.",
+   "next": [
+    "ap_three"
+   ]
+  },
+  {
+   "id": "ap_three",
+   "topic": "appraisal",
+   "level": 2,
+   "ask": "Name two of the three parts (purposes) of an appraisal.",
+   "need": [
+    {
+     "idea": "review work-related behaviour",
+     "any": [
+      "behaviour",
+      "behavior",
+      "review"
+     ]
+    },
+    {
+     "idea": "make promotion and salary decisions",
+     "any": [
+      "promotion",
+      "salary",
+      "pay"
+     ]
+    },
+    {
+     "idea": "part of the career planning process",
+     "any": [
+      "career",
+      "planning"
+     ]
+    }
+   ],
+   "answer": "Reviewing their work-related behaviour, making promotion and salary decisions, and being part of the career planning process.",
+   "src": "HRM Lecture 5",
+   "min": 2
+  },
+  {
+   "id": "ap_career",
+   "topic": "appraisal",
+   "level": 1,
+   "ask": "Appraisal is part of which planning process?",
+   "need": [
+    [
+     "career planning",
+     "career"
+    ]
+   ],
+   "answer": "The career planning process.",
+   "src": "HRM Lecture 5",
+   "cloze": "Appraisal is part of the [career] planning process."
+  },
+  {
+   "id": "ap_360",
+   "topic": "appraisal",
+   "level": 1,
+   "ask": "What is it called when an appraisal collects ratings from many sources, not just the line manager?",
+   "need": [
+    [
+     "360",
+     "360 degree",
+     "multi rater",
+     "multi source",
+     "multisource"
+    ]
+   ],
+   "answer": "360-degree feedback (multi-rater or multi-source appraisal).",
+   "src": "HRM Lecture 5",
+   "next": [
+    "ap_360_why"
+   ],
+   "cloze": "Collecting appraisal data from a variety of sources is called [360] degree feedback."
+  },
+  {
+   "id": "ap_360_why",
+   "topic": "appraisal",
+   "level": 2,
+   "ask": "Why is 360-degree feedback used?",
+   "need": [
+    {
+     "idea": "to overcome the drawbacks of traditional line-manager-based systems",
+     "any": [
+      "line manager",
+      "manager",
+      "traditional",
+      "disadvantages",
+      "disadvantage",
+      "drawbacks",
+      "overcome",
+      "bias"
+     ]
+    },
+    {
+     "idea": "by collecting data from a variety of sources",
+     "any": [
+      "variety",
+      "sources",
+      "many people",
+      "different people",
+      "multiple",
+      "several"
+     ]
+    }
+   ],
+   "answer": "It collects data from a variety of sources, to overcome the disadvantages of traditional line-manager-based systems.",
+   "src": "HRM Lecture 5"
+  },
+  {
+   "id": "ap_keeper",
+   "topic": "appraisal",
+   "level": 1,
+   "ask": "What does Netflix call its unusual evaluation process?",
+   "need": [
+    [
+     "keeper test",
+     "keeper"
+    ]
+   ],
+   "answer": "The Keeper Test.",
+   "src": "HRM Lecture 5",
+   "next": [
+    "ap_keeper_q"
+   ],
+   "cloze": "Netflix evaluates staff with the [Keeper] Test."
+  },
+  {
+   "id": "ap_keeper_q",
+   "topic": "appraisal",
+   "level": 2,
+   "ask": "What is the key question managers ask in Netflix's Keeper Test?",
+   "need": [
+    {
+     "idea": "if they left tomorrow",
+     "any": [
+      "left",
+      "leave",
+      "leaving",
+      "quit",
+      "resign"
+     ]
+    },
+    {
+     "idea": "would the company fight to keep them",
+     "any": [
+      "fight",
+      "keep",
+      "keeping",
+      "retain"
+     ]
+    }
+   ],
+   "answer": "If this person left tomorrow, would the company fight to keep them?",
+   "src": "HRM Lecture 5",
+   "next": [
+    "ap_keeper_no"
+   ]
+  },
+  {
+   "id": "ap_keeper_no",
+   "topic": "appraisal",
+   "level": 2,
+   "ask": "In the Keeper Test, what happens if the answer is no, and what is the aim?",
+   "need": [
+    {
+     "idea": "Netflix parts ways and hires someone else",
+     "any": [
+      "part ways",
+      "parts ways",
+      "let go",
+      "fire",
+      "fired",
+      "dismiss",
+      "hire someone",
+      "replace",
+      "leave",
+      "lose"
+     ]
+    },
+    {
+     "idea": "to keep a consistently high-performing team",
+     "any": [
+      "high performing",
+      "high performance",
+      "strong",
+      "best",
+      "top"
+     ]
+    }
+   ],
+   "answer": "Netflix parts ways and hires someone else, so the team stays consistently high-performing by keeping only strong contributors.",
+   "src": "HRM Lecture 5"
+  },
+  {
+   "id": "me_four",
+   "topic": "methods",
+   "level": 1,
+   "ask": "Name the four approaches (methods) of appraisal.",
+   "need": [
+    [
+     "attribute"
+    ],
+    [
+     "comparative",
+     "comparison"
+    ],
+    [
+     "behavioural",
+     "behavioral",
+     "behaviour",
+     "behavior"
+    ],
+    [
+     "results",
+     "result"
+    ]
+   ],
+   "answer": "The attribute, comparative, behavioural and results approaches.",
+   "src": "HRM Lecture 5",
+   "min": 4,
+   "hint": "Traits, other people, actions, outcomes."
+  },
+  {
+   "id": "me_attr",
+   "topic": "methods",
+   "level": 1,
+   "ask": "Which appraisal approach rates people on traits such as initiative and leadership?",
+   "need": [
+    [
+     "attribute",
+     "attribute approach"
+    ]
+   ],
+   "answer": "The attribute approach.",
+   "src": "HRM Lecture 5",
+   "apply": "Staff are scored 1–5 on initiative, leadership and reliability on a graphic rating scale. Which approach is this?",
+   "traps": [
+    {
+     "any": [
+      "behavioural",
+      "behavioral"
+     ],
+     "why": "The behavioural approach looks at what someone does (e.g. critical incidents). Rating traits like initiative is the attribute approach.",
+     "skill": "approaches",
+     "veto": true
+    }
+   ],
+   "next": [
+    "me_grs"
+   ]
+  },
+  {
+   "id": "me_grs",
+   "topic": "methods",
+   "level": 2,
+   "ask": "Give an example of an attribute-approach appraisal tool.",
+   "need": [
+    [
+     "graphic rating",
+     "rating scale",
+     "graphic"
+    ]
+   ],
+   "answer": "A graphic rating (performance) scale.",
+   "src": "HRM Lecture 5",
+   "cloze": "An example of the attribute approach is a [graphic rating] scale."
+  },
+  {
+   "id": "me_comp",
+   "topic": "methods",
+   "level": 1,
+   "ask": "Which appraisal approach compares an individual's performance with that of others?",
+   "need": [
+    [
+     "comparative",
+     "comparative approach",
+     "comparison",
+     "compare"
+    ]
+   ],
+   "answer": "The comparative approach.",
+   "src": "HRM Lecture 5",
+   "apply": "A manager lines up all ten sales staff from best to worst. Which appraisal approach is that?",
+   "traps": [
+    {
+     "any": [
+      "results"
+     ],
+     "why": "The results approach looks at goals met (e.g. MBO). Ranking people against each other is the comparative approach.",
+     "skill": "approaches",
+     "veto": true
+    }
+   ],
+   "next": [
+    "me_comp_ex"
+   ]
+  },
+  {
+   "id": "me_comp_ex",
+   "topic": "methods",
+   "level": 2,
+   "ask": "Give two examples of the comparative approach.",
+   "need": [
+    {
+     "idea": "ranking",
+     "any": [
+      "ranking",
+      "rank"
+     ]
+    },
+    {
+     "idea": "forced distribution",
+     "any": [
+      "forced distribution",
+      "forced ranking",
+      "forced"
+     ]
+    }
+   ],
+   "answer": "Ranking and the forced distribution method.",
+   "src": "HRM Lecture 5",
+   "next": [
+    "me_forced"
+   ]
+  },
+  {
+   "id": "me_forced",
+   "topic": "methods",
+   "level": 2,
+   "ask": "How does the forced distribution method work?",
+   "need": [
+    {
+     "idea": "predetermined percentages",
+     "any": [
+      "percentage",
+      "percentages",
+      "predetermined",
+      "set proportion",
+      "quota",
+      "quotas",
+      "fixed"
+     ]
+    },
+    {
+     "idea": "put into performance categories",
+     "any": [
+      "categories",
+      "category",
+      "groups",
+      "bands"
+     ]
+    }
+   ],
+   "answer": "The employer puts predetermined percentages of ratees into performance categories.",
+   "src": "HRM Lecture 5",
+   "next": [
+    "me_forced_use"
+   ]
+  },
+  {
+   "id": "me_forced_use",
+   "topic": "methods",
+   "level": 3,
+   "ask": "What is forced ranking used to identify?",
+   "need": [
+    {
+     "idea": "who gets training, promotion and financial incentives",
+     "any": [
+      "training",
+      "promotion",
+      "promotions",
+      "incentives",
+      "bonus",
+      "financial"
+     ]
+    },
+    {
+     "idea": "bottom performers to help or fire",
+     "any": [
+      "bottom",
+      "worst",
+      "low performers",
+      "poor performers",
+      "fire",
+      "help"
+     ]
+    }
+   ],
+   "answer": "Who should be given training, promotions and financial incentives, and the bottom performers to help or fire.",
+   "src": "HRM Lecture 5",
+   "min": 1
+  },
+  {
+   "id": "me_beh",
+   "topic": "methods",
+   "level": 1,
+   "ask": "Which appraisal approach defines the behaviours an employee must show to be effective in the job?",
+   "need": [
+    [
+     "behavioural",
+     "behavioral",
+     "behavioural approach"
+    ]
+   ],
+   "answer": "The behavioural approach.",
+   "src": "HRM Lecture 5",
+   "traps": [
+    {
+     "any": [
+      "attribute"
+     ],
+     "why": "The attribute approach rates traits. Defining the behaviours needed to be effective, linked to results, is the behavioural approach.",
+     "skill": "approaches",
+     "veto": true
+    }
+   ],
+   "next": [
+    "me_cim"
+   ]
+  },
+  {
+   "id": "me_beh_link",
+   "topic": "methods",
+   "level": 2,
+   "ask": "In the behavioural approach, what must the behaviours always link to?",
+   "need": [
+    {
+     "idea": "desired results for the organisation",
+     "any": [
+      "results",
+      "result",
+      "outcomes",
+      "organisation's goals"
+     ]
+    }
+   ],
+   "answer": "They must always link to the desired results for the organisation to achieve in its business environment.",
+   "src": "HRM Lecture 5"
+  },
+  {
+   "id": "me_cim",
+   "topic": "methods",
+   "level": 2,
+   "ask": "Describe the critical incident method.",
+   "need": [
+    {
+     "idea": "the manager keeps a log",
+     "any": [
+      "log",
+      "record",
+      "diary",
+      "note",
+      "notes",
+      "keeps"
+     ]
+    },
+    {
+     "idea": "of positive and negative examples of behaviour",
+     "any": [
+      "positive",
+      "negative",
+      "good",
+      "bad",
+      "examples",
+      "incidents"
+     ]
+    },
+    {
+     "idea": "discussed every 6 months",
+     "any": [
+      "6 months",
+      "six months",
+      "meet",
+      "discuss",
+      "twice"
+     ]
+    }
+   ],
+   "answer": "The manager keeps a log of positive and negative examples (critical incidents) of a subordinate's work behaviour; every 6 months they meet to discuss performance using them.",
+   "src": "HRM Lecture 5",
+   "min": 2,
+   "next": [
+    "me_cim_id"
+   ]
+  },
+  {
+   "id": "me_cim_id",
+   "topic": "methods",
+   "level": 3,
+   "ask": "Which appraisal method is this?",
+   "need": [
+    [
+     "critical incident",
+     "critical incidents"
+    ]
+   ],
+   "answer": "The critical incident method (behavioural approach).",
+   "src": "HRM Lecture 5",
+   "apply": "Jo's supervisor jots down each time Jo handles a customer brilliantly or badly, and they go through the list together twice a year. Which method?",
+   "traps": [
+    {
+     "any": [
+      "management by objectives",
+      "mbo"
+     ],
+     "why": "MBO sets measurable goals and tracks progress. A log of good and bad behaviour examples is the critical incident method.",
+     "skill": "approaches",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "me_res",
+   "topic": "methods",
+   "level": 1,
+   "ask": "Give the main example of the results approach to appraisal.",
+   "need": [
+    [
+     "management by objectives",
+     "mbo"
+    ]
+   ],
+   "answer": "Management by objectives (MBO).",
+   "src": "HRM Lecture 5",
+   "cloze": "An example of the results approach is management by [objectives].",
+   "next": [
+    "me_mbo"
+   ]
+  },
+  {
+   "id": "me_mbo",
+   "topic": "methods",
+   "level": 2,
+   "ask": "How does management by objectives work?",
+   "need": [
+    {
+     "idea": "specific measurable goals are set",
+     "any": [
+      "goals",
+      "goal",
+      "objectives",
+      "targets",
+      "measurable",
+      "specific"
+     ]
+    },
+    {
+     "idea": "progress towards them is discussed",
+     "any": [
+      "progress",
+      "discuss",
+      "review",
+      "check"
+     ]
+    }
+   ],
+   "answer": "Management sets specific measurable goals with the employee and discusses their progress towards those goals.",
+   "src": "HRM Lecture 5"
+  },
+  {
+   "id": "me_res_id",
+   "topic": "methods",
+   "level": 3,
+   "ask": "Which appraisal approach is this?",
+   "need": [
+    [
+     "results",
+     "result",
+     "results approach",
+     "management by objectives",
+     "mbo"
+    ]
+   ],
+   "answer": "The results approach (management by objectives).",
+   "src": "HRM Lecture 5",
+   "apply": "Each quarter, Ana and her manager agree three measurable targets and later check how far she got. Which approach is this?",
+   "traps": [
+    {
+     "any": [
+      "comparative"
+     ],
+     "why": "Nobody is compared with anyone else here: measurable goals and progress against them is the results approach (MBO).",
+     "skill": "approaches",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "me_limits",
+   "topic": "methods",
+   "level": 2,
+   "ask": "Give two limitations of performance appraisals from Lecture 5.",
+   "need": [
+    {
+     "idea": "issues in objective setting",
+     "any": [
+      "objective setting",
+      "objectives",
+      "setting objectives"
+     ]
+    },
+    {
+     "idea": "lack of measurements",
+     "any": [
+      "measurement",
+      "measurements",
+      "measure"
+     ]
+    },
+    {
+     "idea": "depends on line manager capability",
+     "any": [
+      "line manager",
+      "manager",
+      "capability"
+     ]
+    },
+    {
+     "idea": "only an annual assessment",
+     "any": [
+      "annual",
+      "once a year",
+      "yearly"
+     ]
+    },
+    {
+     "idea": "clarity of purpose",
+     "any": [
+      "clarity",
+      "purpose",
+      "unclear"
+     ]
+    }
+   ],
+   "answer": "Issues in objective setting, lack of measurements, dependence on line manager capability, being only an annual assessment, and clarity of purpose.",
+   "src": "HRM Lecture 5",
+   "min": 2
+  },
+  {
+   "id": "me_deloitte",
+   "topic": "methods",
+   "level": 2,
+   "ask": "What did Deloitte do instead of traditional appraisals?",
+   "need": [
+    {
+     "idea": "feedback project by project",
+     "any": [
+      "project",
+      "projects"
+     ]
+    }
+   ],
+   "answer": "Managers give feedback on a project-by-project basis.",
+   "src": "HRM Lecture 5",
+   "next": [
+    "me_deloitte_adv"
+   ],
+   "cloze": "Deloitte's managers now give feedback after each [project] instead of a yearly rating."
+  },
+  {
+   "id": "me_deloitte_adv",
+   "topic": "methods",
+   "level": 3,
+   "ask": "What is the advantage of Deloitte's approach?",
+   "need": [
+    {
+     "idea": "objectives can change with business needs",
+     "any": [
+      "change",
+      "changing",
+      "flexible",
+      "business needs"
+     ]
+    },
+    {
+     "idea": "people focus on making a difference, not a number",
+     "any": [
+      "difference",
+      "number",
+      "rating",
+      "score"
+     ]
+    }
+   ],
+   "answer": "Objectives can change regularly with business needs, and employees focus on what they need to do to make a difference rather than fixating on a number.",
+   "src": "HRM Lecture 5",
+   "min": 1
+  },
+  {
+   "id": "rw_def",
+   "topic": "reward",
+   "level": 1,
+   "ask": "Armstrong (2006) says reward management rewards people in three ways. Name two of them.",
+   "need": [
+    {
+     "idea": "fairly",
+     "any": [
+      "fair",
+      "fairly"
+     ]
+    },
+    {
+     "idea": "equitably",
+     "any": [
+      "equitable",
+      "equitably",
+      "equity"
+     ]
+    },
+    {
+     "idea": "consistently",
+     "any": [
+      "consistent",
+      "consistently"
+     ]
+    }
+   ],
+   "answer": "Fairly, equitably and consistently, in accordance with their value to the organisation.",
+   "src": "HRM Lecture 7",
+   "min": 2,
+   "next": [
+    "rw_def_value"
+   ]
+  },
+  {
+   "id": "rw_def_value",
+   "topic": "reward",
+   "level": 2,
+   "ask": "According to Armstrong (2006), people are rewarded in accordance with what, and to help the organisation do what?",
+   "need": [
+    {
+     "idea": "their value to the organisation",
+     "any": [
+      "value",
+      "worth"
+     ]
+    },
+    {
+     "idea": "achieve its strategic goals",
+     "any": [
+      "strategic",
+      "goals",
+      "strategy"
+     ]
+    }
+   ],
+   "answer": "In accordance with their value to the organisation, to help it achieve its strategic goals.",
+   "src": "HRM Lecture 7"
+  },
+  {
+   "id": "rw_two_q",
+   "topic": "reward",
+   "level": 2,
+   "ask": "What are the two fundamental questions of reward management?",
+   "need": [
+    {
+     "idea": "how do we value people?",
+     "any": [
+      "value"
+     ]
+    },
+    {
+     "idea": "how do we reward them based on that value?",
+     "any": [
+      "reward"
+     ]
+    }
+   ],
+   "answer": "How do we value people? And how are we to reward them based on that value?",
+   "src": "HRM Lecture 7"
+  },
+  {
+   "id": "rw_why",
+   "topic": "reward",
+   "level": 1,
+   "ask": "Why do reward systems exist? Give the three reasons.",
+   "need": [
+    {
+     "idea": "to attract staff",
+     "any": [
+      "attract",
+      "recruit",
+      "recruitment"
+     ]
+    },
+    {
+     "idea": "to retain staff",
+     "any": [
+      "retain",
+      "retention",
+      "keep"
+     ]
+    },
+    {
+     "idea": "to motivate staff",
+     "any": [
+      "motivate",
+      "motivation",
+      "motivated"
+     ]
+    }
+   ],
+   "answer": "To attract, retain and motivate staff.",
+   "src": "HRM Lecture 7",
+   "min": 3,
+   "hint": "Get them in, keep them, and get the best out of them."
+  },
+  {
+   "id": "rw_examples",
+   "topic": "reward",
+   "level": 1,
+   "ask": "Give two examples of rewards from Lecture 7 (other than basic pay).",
+   "need": [
+    {
+     "idea": "flexitime",
+     "any": [
+      "flexitime",
+      "flexible"
+     ]
+    },
+    {
+     "idea": "bonus schemes",
+     "any": [
+      "bonus",
+      "bonuses"
+     ]
+    },
+    {
+     "idea": "company cars",
+     "any": [
+      "car",
+      "cars"
+     ]
+    },
+    {
+     "idea": "life insurance",
+     "any": [
+      "insurance"
+     ]
+    },
+    {
+     "idea": "private medical care",
+     "any": [
+      "medical",
+      "healthcare",
+      "health"
+     ]
+    },
+    {
+     "idea": "recognition",
+     "any": [
+      "recognition",
+      "recognise",
+      "praise"
+     ]
+    }
+   ],
+   "answer": "Flexitime, bonus schemes, company cars, life insurance, private medical care and recognition.",
+   "src": "HRM Lecture 7",
+   "min": 2
+  },
+  {
+   "id": "rw_jl",
+   "topic": "reward",
+   "level": 2,
+   "ask": "Which employers' reward is given in Lecture 7 as an example, and what was it?",
+   "need": [
+    {
+     "idea": "John Lewis and Waitrose",
+     "any": [
+      "john lewis",
+      "waitrose"
+     ]
+    },
+    {
+     "idea": "free food over winter",
+     "any": [
+      "food",
+      "free"
+     ]
+    }
+   ],
+   "answer": "John Lewis and Waitrose offered staff free food over winter.",
+   "src": "HRM Lecture 7"
+  },
+  {
+   "id": "rw_challenges",
+   "topic": "reward",
+   "level": 2,
+   "ask": "Reward management has to balance three sets of interests. Whose?",
+   "need": [
+    {
+     "idea": "the employee's",
+     "any": [
+      "employee",
+      "employees",
+      "worker",
+      "individual"
+     ]
+    },
+    {
+     "idea": "the organisation's",
+     "any": [
+      "organisation",
+      "organization",
+      "company",
+      "employer"
+     ]
+    },
+    {
+     "idea": "other employees' (perceived as fair)",
+     "any": [
+      "other employees",
+      "others",
+      "colleagues",
+      "coworkers",
+      "co workers",
+      "fair"
+     ]
+    }
+   ],
+   "answer": "The interests of the employee, of the organisation, and of other employees (it must be perceived as fair).",
+   "src": "HRM Lecture 7",
+   "min": 3
+  },
+  {
+   "id": "rw_motiv",
+   "topic": "reward",
+   "level": 3,
+   "ask": "Does research agree that pay is a motivator?",
+   "need": [
+    {
+     "idea": "no: there's a lack of consensus",
+     "any": [
+      "no consensus",
+      "lack of consensus",
+      "consensus",
+      "disagree",
+      "mixed",
+      "not agree",
+      "unclear",
+      "no agreement",
+      "debated",
+      "divided",
+      "no"
+     ]
+    }
+   ],
+   "answer": "No. Many managers believe pay motivates, but research lacks consensus on pay or reward as a motivator.",
+   "src": "HRM Lecture 7",
+   "traps": [
+    {
+     "any": [
+      "yes"
+     ],
+     "why": "Many managers believe it does, but the lecture stresses a lack of consensus in research.",
+     "skill": "motivation"
+    }
+   ]
+  },
+  {
+   "id": "bp_two",
+   "topic": "pay",
+   "level": 1,
+   "ask": "What are the two broad ways to set base pay rates?",
+   "need": [
+    {
+     "idea": "market rates",
+     "any": [
+      "market",
+      "market rate"
+     ]
+    },
+    {
+     "idea": "job evaluation",
+     "any": [
+      "job evaluation",
+      "evaluation",
+      "job eval"
+     ]
+    }
+   ],
+   "answer": "Market rates and job evaluation.",
+   "src": "HRM Lecture 7",
+   "next": [
+    "bp_ext"
+   ]
+  },
+  {
+   "id": "bp_ext",
+   "topic": "pay",
+   "level": 2,
+   "ask": "Which way of setting base pay looks outward (external), and which looks inward (internal)?",
+   "need": [
+    {
+     "idea": "external: market rates",
+     "any": [
+      "market"
+     ]
+    },
+    {
+     "idea": "internal: job evaluation",
+     "any": [
+      "evaluation",
+      "job eval"
+     ]
+    }
+   ],
+   "answer": "Market rates focus on the external; job evaluation focuses on the internal.",
+   "src": "HRM Lecture 7",
+   "order": true,
+   "traps": [
+    {
+     "any": [
+      "job evaluation is external",
+      "market rates are internal",
+      "market rate is internal",
+      "market is internal"
+     ],
+     "why": "It's the other way round: market rates look outside the organisation, job evaluation looks inside.",
+     "skill": "payways",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "bp_market",
+   "topic": "pay",
+   "level": 1,
+   "ask": "In market rate analysis, what is reward based on?",
+   "need": [
+    {
+     "idea": "what's usually offered for a similar job in the industry",
+     "any": [
+      "similar",
+      "industry",
+      "other companies",
+      "other organisations",
+      "elsewhere",
+      "competitors",
+      "same job"
+     ]
+    }
+   ],
+   "answer": "On what is usually offered for a similar job in the industry.",
+   "src": "HRM Lecture 7",
+   "next": [
+    "bp_sources"
+   ]
+  },
+  {
+   "id": "bp_sources",
+   "topic": "pay",
+   "level": 2,
+   "ask": "Give two sources of data for market rate analysis.",
+   "need": [
+    {
+     "idea": "published surveys",
+     "any": [
+      "survey",
+      "surveys"
+     ]
+    },
+    {
+     "idea": "consultants",
+     "any": [
+      "consultant",
+      "consultants"
+     ]
+    },
+    {
+     "idea": "job advertisements",
+     "any": [
+      "advert",
+      "adverts",
+      "advertisements",
+      "advertisement",
+      "ads",
+      "job ads"
+     ]
+    }
+   ],
+   "answer": "Published surveys, consultants and job advertisements.",
+   "src": "HRM Lecture 7",
+   "min": 2
+  },
+  {
+   "id": "bp_market_pro",
+   "topic": "pay",
+   "level": 2,
+   "ask": "Give two benefits of setting pay by market rates.",
+   "need": [
+    {
+     "idea": "competitive with other organisations",
+     "any": [
+      "competitive",
+      "compete"
+     ]
+    },
+    {
+     "idea": "can be simple",
+     "any": [
+      "simple",
+      "easy"
+     ]
+    },
+    {
+     "idea": "flexible",
+     "any": [
+      "flexible",
+      "flexibility"
+     ]
+    }
+   ],
+   "answer": "Pay is competitive with other organisations, it can be a simple system, and it's flexible.",
+   "src": "HRM Lecture 7",
+   "min": 2
+  },
+  {
+   "id": "bp_market_con",
+   "topic": "pay",
+   "level": 3,
+   "ask": "Give two critiques of market rate analysis.",
+   "need": [
+    {
+     "idea": "lacks transparency, seen as unfair, perpetuates inequality",
+     "any": [
+      "transparency",
+      "transparent",
+      "unfair",
+      "inequality"
+     ]
+    },
+    {
+     "idea": "the data may be unreliable or inaccessible",
+     "any": [
+      "reliable",
+      "reliability",
+      "accessible",
+      "data"
+     ]
+    },
+    {
+     "idea": "looks only at pay, not overall rewards",
+     "any": [
+      "just pay",
+      "only pay",
+      "overall",
+      "total reward",
+      "benefits"
+     ]
+    },
+    {
+     "idea": "ignores how important the role is to the company",
+     "any": [
+      "important",
+      "importance",
+      "value of the role"
+     ]
+    }
+   ],
+   "answer": "It lacks transparency (so can seem unfair and perpetuate inequality), the data may not be reliable or accessible, it looks only at pay rather than overall rewards, and it ignores how important a role is to the company.",
+   "src": "HRM Lecture 7",
+   "min": 2
+  },
+  {
+   "id": "bp_je_aim",
+   "topic": "pay",
+   "level": 1,
+   "ask": "What is the aim of job evaluation?",
+   "need": [
+    {
+     "idea": "systematically determine",
+     "any": [
+      "systematic",
+      "systematically",
+      "method"
+     ]
+    },
+    {
+     "idea": "the relative importance of different jobs",
+     "any": [
+      "relative",
+      "importance",
+      "value",
+      "compare"
+     ]
+    }
+   ],
+   "answer": "A method of determining, on a systematic basis, the relative importance of a number of different jobs.",
+   "src": "HRM Lecture 7",
+   "next": [
+    "bp_je_q"
+   ]
+  },
+  {
+   "id": "bp_je_q",
+   "topic": "pay",
+   "level": 2,
+   "ask": "Job evaluation tries to answer three questions. Give two.",
+   "need": [
+    {
+     "idea": "what is the job's relative value?",
+     "any": [
+      "relative value",
+      "value of the job",
+      "relative",
+      "worth"
+     ]
+    },
+    {
+     "idea": "how can its value be determined?",
+     "any": [
+      "determined",
+      "determine",
+      "how can",
+      "measure"
+     ]
+    },
+    {
+     "idea": "how can this be done fairly / accepted as fair?",
+     "any": [
+      "fair",
+      "accepted",
+      "acceptable"
+     ]
+    }
+   ],
+   "answer": "What is the relative value of the job to the organisation? How can its value be determined? How can this be done in a way most employees accept as fair?",
+   "src": "HRM Lecture 7",
+   "min": 2
+  },
+  {
+   "id": "bp_je_types",
+   "topic": "pay",
+   "level": 1,
+   "ask": "What are the two kinds of job evaluation method?",
+   "need": [
+    {
+     "idea": "analytical",
+     "any": [
+      "analytical",
+      "analytic"
+     ]
+    },
+    {
+     "idea": "non-analytical",
+     "any": [
+      "non analytical",
+      "nonanalytical",
+      "non analytic"
+     ]
+    }
+   ],
+   "answer": "Analytical and non-analytical.",
+   "src": "HRM Lecture 7",
+   "next": [
+    "bp_points"
+   ]
+  },
+  {
+   "id": "bp_points",
+   "topic": "pay",
+   "level": 2,
+   "ask": "Name the two analytical job evaluation methods.",
+   "need": [
+    {
+     "idea": "points-based systems",
+     "any": [
+      "points",
+      "point"
+     ]
+    },
+    {
+     "idea": "job matching",
+     "any": [
+      "matching",
+      "match"
+     ]
+    }
+   ],
+   "answer": "Points-based systems and job matching.",
+   "src": "HRM Lecture 7",
+   "next": [
+    "bp_points_how"
+   ]
+  },
+  {
+   "id": "bp_points_how",
+   "topic": "pay",
+   "level": 2,
+   "ask": "How does a points-based job evaluation system work?",
+   "need": [
+    {
+     "idea": "breaks the job into key factors",
+     "any": [
+      "factors",
+      "factor",
+      "break",
+      "breaks"
+     ]
+    },
+    {
+     "idea": "gives points for each factor",
+     "any": [
+      "points",
+      "score"
+     ]
+    }
+   ],
+   "answer": "It breaks jobs down into key factors and gives points for each factor.",
+   "src": "HRM Lecture 7"
+  },
+  {
+   "id": "bp_match_id",
+   "topic": "pay",
+   "level": 3,
+   "ask": "Which job evaluation method is this?",
+   "need": [
+    [
+     "job matching",
+     "matching"
+    ]
+   ],
+   "answer": "Job matching (analytical).",
+   "src": "HRM Lecture 7",
+   "apply": "HR compares what a new role involves with a set of generic role profiles to decide its grade. Which method is this?",
+   "traps": [
+    {
+     "any": [
+      "non analytical"
+     ],
+     "why": "Non-analytical is ranking by subjective judgement. Matching a role to generic role profiles is job matching, an analytical method.",
+     "skill": "eval",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "bp_nonan_id",
+   "topic": "pay",
+   "level": 3,
+   "ask": "Which kind of job evaluation is this?",
+   "need": [
+    [
+     "non analytical",
+     "nonanalytical",
+     "non analytic"
+    ]
+   ],
+   "answer": "Non-analytical job evaluation.",
+   "src": "HRM Lecture 7",
+   "apply": "HR simply puts all the jobs in order of importance based on their own judgement. Which kind of job evaluation is this?",
+   "traps": [
+    {
+     "any": [
+      "market"
+     ],
+     "why": "Market rates look outside the organisation. HR ranking jobs by their own judgement is non-analytical job evaluation.",
+     "skill": "payways",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "bp_je_pro",
+   "topic": "pay",
+   "level": 2,
+   "ask": "Give a benefit of job evaluation.",
+   "need": [
+    {
+     "idea": "fairer, more transparent systems",
+     "any": [
+      "fair",
+      "fairer",
+      "transparent",
+      "transparency"
+     ]
+    },
+    {
+     "idea": "value based on what the role contributes",
+     "any": [
+      "contributes",
+      "contribution",
+      "contribute",
+      "role"
+     ]
+    }
+   ],
+   "answer": "It can arrive at fairer and more transparent systems, with value based on what the role contributes to the organisation.",
+   "src": "HRM Lecture 7",
+   "min": 1
+  },
+  {
+   "id": "bp_je_con",
+   "topic": "pay",
+   "level": 3,
+   "ask": "Give two critiques of job evaluation.",
+   "need": [
+    {
+     "idea": "mistrust if introduced to an existing organisation",
+     "any": [
+      "mistrust",
+      "distrust",
+      "trust",
+      "existing"
+     ]
+    },
+    {
+     "idea": "may not reflect the demands of a job",
+     "any": [
+      "demands",
+      "reflect",
+      "accurately"
+     ]
+    },
+    {
+     "idea": "still needs to consider the market rate",
+     "any": [
+      "market"
+     ]
+    }
+   ],
+   "answer": "Employees may mistrust it if it's introduced to an existing organisation, it's argued not to reflect a job's demands accurately, and it still needs to consider the market rate.",
+   "src": "HRM Lecture 7",
+   "min": 2
+  },
+  {
+   "id": "prp_def",
+   "topic": "prp",
+   "level": 1,
+   "ask": "What does performance-related pay (PRP) attempt to do?",
+   "need": [
+    {
+     "idea": "link individual rewards to performance",
+     "any": [
+      "link",
+      "linked",
+      "linking",
+      "based on",
+      "tied",
+      "depend"
+     ]
+    },
+    {
+     "idea": "performance",
+     "any": [
+      "performance",
+      "perform"
+     ]
+    }
+   ],
+   "answer": "It attempts to link individual rewards to their (organisational) performance.",
+   "src": "HRM Lecture 7",
+   "next": [
+    "prp_assume"
+   ]
+  },
+  {
+   "id": "prp_assume",
+   "topic": "prp",
+   "level": 2,
+   "ask": "What is the fundamental assumption behind PRP?",
+   "need": [
+    {
+     "idea": "financial rewards linked to performance",
+     "any": [
+      "financial",
+      "money",
+      "pay",
+      "reward"
+     ]
+    },
+    {
+     "idea": "act as a motivator",
+     "any": [
+      "motivate",
+      "motivator",
+      "motivation",
+      "motivates"
+     ]
+    }
+   ],
+   "answer": "That financial rewards linked to performance act as a motivator to increase performance.",
+   "src": "HRM Lecture 7"
+  },
+  {
+   "id": "prp_types",
+   "topic": "prp",
+   "level": 1,
+   "ask": "PRP is based around two factors. Name them.",
+   "need": [
+    {
+     "idea": "merit-based",
+     "any": [
+      "merit"
+     ]
+    },
+    {
+     "idea": "goal-based",
+     "any": [
+      "goal",
+      "goals",
+      "objective",
+      "objectives"
+     ]
+    }
+   ],
+   "answer": "Merit-based and goal-based.",
+   "src": "HRM Lecture 7",
+   "next": [
+    "prp_merit"
+   ]
+  },
+  {
+   "id": "prp_merit",
+   "topic": "prp",
+   "level": 2,
+   "ask": "What does merit-based PRP rely on?",
+   "need": [
+    {
+     "idea": "a superior's judgement of performance",
+     "any": [
+      "superior",
+      "manager",
+      "boss",
+      "supervisor",
+      "judgement",
+      "judgment",
+      "judge"
+     ]
+    }
+   ],
+   "answer": "A superior's judgement of the subordinate's performance, usually yearly and linked to appraisal meetings, so it's subjective.",
+   "src": "HRM Lecture 7",
+   "next": [
+    "prp_goal"
+   ]
+  },
+  {
+   "id": "prp_goal",
+   "topic": "prp",
+   "level": 2,
+   "ask": "How does goal-based PRP work, and what's its weakness?",
+   "need": [
+    {
+     "idea": "reward depends on meeting agreed or imposed objectives",
+     "any": [
+      "objectives",
+      "goals",
+      "targets",
+      "meeting"
+     ]
+    },
+    {
+     "idea": "not all jobs have clear goals the employee controls",
+     "any": [
+      "not all",
+      "clear",
+      "control",
+      "controlled"
+     ]
+    }
+   ],
+   "answer": "Specific objectives are agreed (or imposed) and reward depends on meeting them; but not all jobs have clear goals, or goals the employee controls.",
+   "src": "HRM Lecture 7"
+  },
+  {
+   "id": "prp_subj",
+   "topic": "prp",
+   "level": 2,
+   "ask": "Which type of PRP tends to be much less subjective?",
+   "need": [
+    [
+     "goal",
+     "goal based"
+    ]
+   ],
+   "answer": "Goal-based PRP.",
+   "src": "HRM Lecture 7",
+   "traps": [
+    {
+     "any": [
+      "merit"
+     ],
+     "why": "Merit-based PRP relies on a superior's judgement, so it's the subjective one.",
+     "skill": "prp",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "prp_merit_id",
+   "topic": "prp",
+   "level": 3,
+   "ask": "Which type of PRP is this?",
+   "need": [
+    [
+     "merit",
+     "merit based"
+    ]
+   ],
+   "answer": "Merit-based PRP.",
+   "src": "HRM Lecture 7",
+   "apply": "At her annual appraisal, Zara's manager decides how big her pay rise should be from his view of how well she's done. Which kind of PRP?",
+   "traps": [
+    {
+     "any": [
+      "goal"
+     ],
+     "why": "No goals were agreed; her pay depends on her superior's judgement, so it's merit-based.",
+     "skill": "prp",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "prp_pros",
+   "topic": "prp",
+   "level": 2,
+   "ask": "Give two argued benefits of PRP.",
+   "need": [
+    {
+     "idea": "attract and retain good performers",
+     "any": [
+      "attract",
+      "retain",
+      "retention"
+     ]
+    },
+    {
+     "idea": "improve motivation",
+     "any": [
+      "motivation",
+      "motivate",
+      "motivated"
+     ]
+    },
+    {
+     "idea": "clarify job roles and duties",
+     "any": [
+      "clarify",
+      "clear",
+      "roles",
+      "duties"
+     ]
+    },
+    {
+     "idea": "identify developmental objectives",
+     "any": [
+      "developmental",
+      "development"
+     ]
+    },
+    {
+     "idea": "reward without needing to promote",
+     "any": [
+      "promote",
+      "promotion"
+     ]
+    }
+   ],
+   "answer": "Attracting and retaining good performers, improving motivation, clarifying job roles and duties, identifying developmental objectives, and rewarding employees without the need to promote them.",
+   "src": "HRM Lecture 7",
+   "min": 2
+  },
+  {
+   "id": "prp_cons",
+   "topic": "prp",
+   "level": 3,
+   "ask": "Give two critiques of PRP.",
+   "need": [
+    {
+     "idea": "reinforces hierarchy and management control",
+     "any": [
+      "hierarchy",
+      "power",
+      "control"
+     ]
+    },
+    {
+     "idea": "lacks transparency (subjective)",
+     "any": [
+      "transparency",
+      "transparent",
+      "subjective"
+     ]
+    },
+    {
+     "idea": "narrow focus on some parts of the work",
+     "any": [
+      "narrow",
+      "focus"
+     ]
+    },
+    {
+     "idea": "harms teamwork",
+     "any": [
+      "teamwork",
+      "team",
+      "teams"
+     ]
+    },
+    {
+     "idea": "outside factors affect outcomes",
+     "any": [
+      "outside",
+      "beyond",
+      "external",
+      "factors"
+     ]
+    }
+   ],
+   "answer": "It reinforces hierarchy and management control, often lacks transparency, encourages a narrow focus, can harm teamwork, and outcomes depend on factors outside employees' control.",
+   "src": "HRM Lecture 7",
+   "min": 2
+  },
+  {
+   "id": "prp_when",
+   "topic": "prp",
+   "level": 3,
+   "ask": "In what conditions is PRP favourable?",
+   "need": [
+    {
+     "idea": "individual performance can be meaningfully measured",
+     "any": [
+      "measured",
+      "measure",
+      "measurable"
+     ]
+    },
+    {
+     "idea": "the individual controls the outcome of their work",
+     "any": [
+      "control",
+      "controls"
+     ]
+    }
+   ],
+   "answer": "Where individual performance can be meaningfully measured and individuals are in control of the outcome of their work.",
+   "src": "HRM Lecture 7"
+  },
+  {
+   "id": "el_def",
+   "topic": "emotional",
+   "level": 1,
+   "ask": "Define emotional labour.",
+   "need": [
+    {
+     "idea": "managing feeling",
+     "any": [
+      "management of feeling",
+      "managing feeling",
+      "manage feelings",
+      "managing emotions",
+      "manage emotions",
+      "control emotions",
+      "feelings",
+      "emotions"
+     ]
+    },
+    {
+     "idea": "to create a publicly observable display",
+     "any": [
+      "display",
+      "observable",
+      "public",
+      "publicly",
+      "facial",
+      "bodily",
+      "show"
+     ]
+    },
+    {
+     "idea": "sold for a wage",
+     "any": [
+      "wage",
+      "paid",
+      "pay",
+      "exchange value",
+      "sold"
+     ]
+    }
+   ],
+   "answer": "The management of feeling to create a publicly observable facial and bodily display; it is sold for a wage, so it has exchange value.",
+   "src": "HRM Lecture 8",
+   "min": 2,
+   "next": [
+    "el_jobs"
+   ]
+  },
+  {
+   "id": "el_jobs",
+   "topic": "emotional",
+   "level": 1,
+   "ask": "Give two examples of jobs involving emotional labour from Lecture 8.",
+   "need": [
+    {
+     "idea": "service roles",
+     "any": [
+      "service",
+      "retail",
+      "customer"
+     ]
+    },
+    {
+     "idea": "police",
+     "any": [
+      "police"
+     ]
+    },
+    {
+     "idea": "healthcare",
+     "any": [
+      "healthcare",
+      "health",
+      "nurse",
+      "nurses",
+      "doctor"
+     ]
+    },
+    {
+     "idea": "lawyers",
+     "any": [
+      "lawyer",
+      "lawyers"
+     ]
+    }
+   ],
+   "answer": "Service-based roles, the police, healthcare and lawyers.",
+   "src": "HRM Lecture 8",
+   "min": 2
+  },
+  {
+   "id": "el_high",
+   "topic": "emotional",
+   "level": 2,
+   "ask": "High emotional labour jobs have three factors. Give two.",
+   "need": [
+    {
+     "idea": "frequent interaction with the public",
+     "any": [
+      "frequent",
+      "public",
+      "customers",
+      "interactions"
+     ]
+    },
+    {
+     "idea": "expected to induce emotions in others",
+     "any": [
+      "induce",
+      "inducing",
+      "emotions in others",
+      "make others feel"
+     ]
+    },
+    {
+     "idea": "employer controls these emotional interactions",
+     "any": [
+      "control",
+      "management",
+      "managed",
+      "controlled"
+     ]
+    }
+   ],
+   "answer": "Frequent interactions with the public, the expectation of inducing emotions in others, and the management or control of these emotional interactions.",
+   "src": "HRM Lecture 8",
+   "min": 2
+  },
+  {
+   "id": "el_types",
+   "topic": "emotional",
+   "level": 1,
+   "ask": "What are the two types of emotional labour acting?",
+   "need": [
+    {
+     "idea": "surface acting",
+     "any": [
+      "surface"
+     ]
+    },
+    {
+     "idea": "deep acting",
+     "any": [
+      "deep"
+     ]
+    }
+   ],
+   "answer": "Surface acting and deep acting.",
+   "src": "HRM Lecture 8",
+   "next": [
+    "el_surface",
+    "el_deep"
+   ]
+  },
+  {
+   "id": "el_surface",
+   "topic": "emotional",
+   "level": 2,
+   "ask": "What is surface acting?",
+   "need": [
+    {
+     "idea": "changing outward expressions",
+     "any": [
+      "expression",
+      "expressions",
+      "outward",
+      "surface",
+      "face"
+     ]
+    },
+    {
+     "idea": "faking or suppressing emotions",
+     "any": [
+      "fake",
+      "faking",
+      "suppress",
+      "suppressing",
+      "pretend",
+      "hide",
+      "hiding"
+     ]
+    }
+   ],
+   "answer": "Workers modify their expressions on the surface and suppress or fake emotions to comply with the emotion 'rules'.",
+   "src": "HRM Lecture 8",
+   "traps": [
+    {
+     "any": [
+      "really feel",
+      "actually feel",
+      "genuinely feel",
+      "experience the emotion"
+     ],
+     "why": "Actually feeling the required emotion is deep acting. Surface acting only changes outward expressions.",
+     "skill": "acting",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "el_deep",
+   "topic": "emotional",
+   "level": 2,
+   "ask": "What is deep acting?",
+   "need": [
+    {
+     "idea": "trying to actually experience the required emotions",
+     "any": [
+      "feel",
+      "feeling",
+      "experience",
+      "produce",
+      "genuine",
+      "genuinely",
+      "really"
+     ]
+    }
+   ],
+   "answer": "Workers try to follow and experience the emotion 'rules', producing the desired feelings when interacting with others.",
+   "src": "HRM Lecture 8",
+   "traps": [
+    {
+     "any": [
+      "fake",
+      "faking",
+      "pretend",
+      "suppress"
+     ],
+     "why": "Faking or suppressing emotions is surface acting. Deep acting means trying to really feel them.",
+     "skill": "acting",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "el_surface_id",
+   "topic": "emotional",
+   "level": 3,
+   "ask": "Which type of acting is this?",
+   "need": [
+    [
+     "surface",
+     "surface acting"
+    ]
+   ],
+   "answer": "Surface acting.",
+   "src": "HRM Lecture 8",
+   "apply": "A call-centre worker is furious after a rude caller but keeps a bright, cheerful voice anyway. Which type of emotional labour acting?",
+   "traps": [
+    {
+     "any": [
+      "deep"
+     ],
+     "why": "She isn't trying to feel cheerful, just sound it: that's surface acting.",
+     "skill": "acting",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "el_deep_id",
+   "topic": "emotional",
+   "level": 3,
+   "ask": "Which type of acting is this?",
+   "need": [
+    [
+     "deep",
+     "deep acting"
+    ]
+   ],
+   "answer": "Deep acting.",
+   "src": "HRM Lecture 8",
+   "apply": "Before each shift a nurse reminds herself how scared patients feel, so that she genuinely feels caring towards them. Which type of acting?",
+   "traps": [
+    {
+     "any": [
+      "surface"
+     ],
+     "why": "She's working on her actual feelings, not just her face: that's deep acting.",
+     "skill": "acting",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "el_manage",
+   "topic": "emotional",
+   "level": 2,
+   "ask": "Give two ways employers manage emotional labour.",
+   "need": [
+    {
+     "idea": "recruitment and training",
+     "any": [
+      "recruitment",
+      "recruit",
+      "training",
+      "train",
+      "hire",
+      "hiring",
+      "fit"
+     ]
+    },
+    {
+     "idea": "monitoring and rewards",
+     "any": [
+      "monitor",
+      "monitoring",
+      "reward",
+      "rewards"
+     ]
+    },
+    {
+     "idea": "breaks, uniform and office space",
+     "any": [
+      "breaks",
+      "uniform",
+      "uniforms",
+      "office",
+      "space"
+     ]
+    }
+   ],
+   "answer": "Through recruitment and training (hiring people who 'fit'), monitoring and rewarding good EL, and things like breaks, uniform and office space.",
+   "src": "HRM Lecture 8",
+   "min": 2
+  },
+  {
+   "id": "el_why",
+   "topic": "emotional",
+   "level": 2,
+   "ask": "Why is emotional labour important? Give the two reasons.",
+   "need": [
+    {
+     "idea": "high quality service and customer satisfaction",
+     "any": [
+      "service",
+      "customer",
+      "customers",
+      "satisfaction"
+     ]
+    },
+    {
+     "idea": "workplace wellbeing",
+     "any": [
+      "wellbeing",
+      "well being",
+      "welfare",
+      "health"
+     ]
+    }
+   ],
+   "answer": "High quality service and customer satisfaction, and workplace wellbeing.",
+   "src": "HRM Lecture 8"
+  },
+  {
+   "id": "el_pos",
+   "topic": "emotional",
+   "level": 2,
+   "ask": "Give a positive experience of emotional labour.",
+   "need": [
+    {
+     "idea": "congruence between feelings and display",
+     "any": [
+      "congruence",
+      "match",
+      "matches",
+      "congruent"
+     ]
+    },
+    {
+     "idea": "satisfaction from performing it",
+     "any": [
+      "satisfaction",
+      "satisfying",
+      "satisfied"
+     ]
+    },
+    {
+     "idea": "work as a source of enjoyment",
+     "any": [
+      "enjoy",
+      "enjoyment",
+      "fun"
+     ]
+    }
+   ],
+   "answer": "Congruence between actual feelings and the emotions displayed, satisfaction from performing emotional labour (deep acting is linked to more life satisfaction), and work can be a source of enjoyment.",
+   "src": "HRM Lecture 8",
+   "min": 1
+  },
+  {
+   "id": "el_neg",
+   "topic": "emotional",
+   "level": 2,
+   "ask": "Give two negative experiences of emotional labour.",
+   "need": [
+    {
+     "idea": "emotional exhaustion",
+     "any": [
+      "exhaustion",
+      "exhausted",
+      "burnout",
+      "tired"
+     ]
+    },
+    {
+     "idea": "dissatisfaction or alienation",
+     "any": [
+      "dissatisfaction",
+      "alienation",
+      "alienated"
+     ]
+    },
+    {
+     "idea": "poor psychological health",
+     "any": [
+      "psychological",
+      "mental health"
+     ]
+    },
+    {
+     "idea": "fear, mistrust and defiance towards employers",
+     "any": [
+      "fear",
+      "mistrust",
+      "defiance"
+     ]
+    },
+    {
+     "idea": "gap between faced and real feelings",
+     "any": [
+      "discrepancy",
+      "discrepance",
+      "real feelings",
+      "gap"
+     ]
+    },
+    {
+     "idea": "hard over long periods",
+     "any": [
+      "long periods",
+      "long time"
+     ]
+    }
+   ],
+   "answer": "Emotional exhaustion, dissatisfaction, alienation and poor psychological health; close control can bring fear, mistrust and defiance; the gap between displayed and real feelings is hard to deal with; and it's challenging over long periods.",
+   "src": "HRM Lecture 8",
+   "min": 2
+  },
+  {
+   "id": "el_cont",
+   "topic": "emotional",
+   "level": 3,
+   "ask": "Is emotional labour only found in service jobs?",
+   "need": [
+    {
+     "idea": "no: it varies along a continuum",
+     "any": [
+      "continuum",
+      "varies",
+      "vary",
+      "most jobs",
+      "all jobs",
+      "every job",
+      "not only",
+      "no"
+     ]
+    }
+   ],
+   "answer": "No. It varies across a continuum; most jobs have emotional aspects because people interact with team members, supervisors and clients.",
+   "src": "HRM Lecture 8"
+  },
+  {
+   "id": "al_def",
+   "topic": "aesthetic",
+   "level": 1,
+   "ask": "What is aesthetic labour, in short?",
+   "need": [
+    {
+     "idea": "workers' embodied capacities and attributes",
+     "any": [
+      "embodied",
+      "appearance",
+      "looks",
+      "body",
+      "attributes",
+      "capacities"
+     ]
+    },
+    {
+     "idea": "developed and commodified by employers",
+     "any": [
+      "commodify",
+      "commodified",
+      "commodity",
+      "employers",
+      "develop",
+      "mobilise",
+      "mobilize"
+     ]
+    },
+    {
+     "idea": "to produce a style of service",
+     "any": [
+      "style",
+      "service"
+     ]
+    }
+   ],
+   "answer": "A supply of embodied capacities and attributes that workers bring; employers mobilise, develop and commodify them (through recruitment, selection and training) into skills geared to producing a 'style' of service encounter.",
+   "src": "HRM Lecture 8",
+   "min": 2,
+   "next": [
+    "al_parts"
+   ]
+  },
+  {
+   "id": "al_parts",
+   "topic": "aesthetic",
+   "level": 1,
+   "ask": "Aesthetic labour includes a worker's style and which two other things?",
+   "need": [
+    {
+     "idea": "accent",
+     "any": [
+      "accent",
+      "speech",
+      "voice"
+     ]
+    },
+    {
+     "idea": "attractiveness",
+     "any": [
+      "attractiveness",
+      "attractive",
+      "looks",
+      "appearance"
+     ]
+    }
+   ],
+   "answer": "Their style, accent and attractiveness.",
+   "src": "HRM Lecture 8"
+  },
+  {
+   "id": "al_how",
+   "topic": "aesthetic",
+   "level": 2,
+   "ask": "Through which three processes do employers turn workers' attributes into 'skills'?",
+   "need": [
+    {
+     "idea": "recruitment",
+     "any": [
+      "recruitment",
+      "recruit",
+      "recruiting"
+     ]
+    },
+    {
+     "idea": "selection",
+     "any": [
+      "selection",
+      "select",
+      "selecting"
+     ]
+    },
+    {
+     "idea": "training",
+     "any": [
+      "training",
+      "train"
+     ]
+    }
+   ],
+   "answer": "Recruitment, selection and training.",
+   "src": "HRM Lecture 8",
+   "min": 2
+  },
+  {
+   "id": "al_prada",
+   "topic": "aesthetic",
+   "level": 2,
+   "ask": "Which company's managers in Japan were told to get rid of staff who didn't have its 'look'?",
+   "need": [
+    [
+     "prada"
+    ]
+   ],
+   "answer": "Prada.",
+   "src": "HRM Lecture 8",
+   "cloze": "Managers at [Prada] in Japan were told to eliminate staff without the brand's look."
+  },
+  {
+   "id": "al_lookism",
+   "topic": "aesthetic",
+   "level": 1,
+   "ask": "What is lookism?",
+   "need": [
+    {
+     "idea": "employment discrimination",
+     "any": [
+      "discrimination",
+      "discriminate",
+      "discriminating"
+     ]
+    },
+    {
+     "idea": "based on appearance",
+     "any": [
+      "appearance",
+      "looks",
+      "attractiveness",
+      "how they look"
+     ]
+    }
+   ],
+   "answer": "Employment discrimination centred on employee appearance.",
+   "src": "HRM Lecture 8",
+   "next": [
+    "al_law"
+   ]
+  },
+  {
+   "id": "al_law",
+   "topic": "aesthetic",
+   "level": 2,
+   "ask": "Which UK law aims to stop appearance-based discrimination like this?",
+   "need": [
+    [
+     "equality act",
+     "equality"
+    ]
+   ],
+   "answer": "The Equality Act 2010.",
+   "src": "HRM Lecture 8",
+   "cloze": "The [Equality] Act 2010 aims to stop this."
+  },
+  {
+   "id": "al_advocates",
+   "topic": "aesthetic",
+   "level": 3,
+   "ask": "How do advocates of aesthetic labour defend it?",
+   "need": [
+    {
+     "idea": "there's a business case",
+     "any": [
+      "business case",
+      "business",
+      "brand"
+     ]
+    },
+    {
+     "idea": "standards apply evenly to all workers",
+     "any": [
+      "evenly",
+      "equally",
+      "all workers",
+      "everyone",
+      "same"
+     ]
+    }
+   ],
+   "answer": "It's not discrimination if there's a business case, and standards are applied evenly to all workers.",
+   "src": "HRM Lecture 8",
+   "min": 1,
+   "next": [
+    "al_critics"
+   ]
+  },
+  {
+   "id": "al_critics",
+   "topic": "aesthetic",
+   "level": 3,
+   "ask": "What do critics of aesthetic labour argue?",
+   "need": [
+    {
+     "idea": "preferred dispositions aren't equally distributed in society",
+     "any": [
+      "not equally",
+      "unequal",
+      "unequally",
+      "distributed",
+      "socially"
+     ]
+    },
+    {
+     "idea": "the 'right' look is usually middle class",
+     "any": [
+      "middle class",
+      "class",
+      "conventional"
+     ]
+    }
+   ],
+   "answer": "The preferred dispositions aren't equally socially distributed, and the 'right' aesthetic is often middle class and conventional.",
+   "src": "HRM Lecture 8",
+   "min": 1
+  },
+  {
+   "id": "al_hybrid",
+   "topic": "aesthetic",
+   "level": 3,
+   "ask": "Shop assistants are low paid, so how do retailers get a middle-class aesthetic? Give one way.",
+   "need": [
+    {
+     "idea": "products appeal to staff as consumers",
+     "any": [
+      "consumer",
+      "consumers",
+      "products",
+      "brand"
+     ]
+    },
+    {
+     "idea": "hire 'hybrid' worker-consumers",
+     "any": [
+      "hybrid",
+      "buy"
+     ]
+    }
+   ],
+   "answer": "The products resonate with employees' consumer interests (not their interests as workers), and they hire hybrid worker-consumers who will buy the brand.",
+   "src": "HRM Lecture 8",
+   "min": 1,
+   "next": [
+    "al_turnover"
+   ]
+  },
+  {
+   "id": "al_turnover",
+   "topic": "aesthetic",
+   "level": 3,
+   "ask": "Why do these hybrid worker-consumers often lead to high turnover?",
+   "need": [
+    {
+     "idea": "their satisfaction is short-lived",
+     "any": [
+      "short lived",
+      "short",
+      "doesn t last",
+      "doesnt last",
+      "fades",
+      "wears off",
+      "temporary"
+     ]
+    }
+   ],
+   "answer": "Their satisfaction is often short-lived, so turnover is high.",
+   "src": "HRM Lecture 8"
+  },
+  {
+   "id": "al_retail",
+   "topic": "aesthetic",
+   "level": 2,
+   "ask": "In retail, why does aesthetic labour matter to customers?",
+   "need": [
+    {
+     "idea": "consumers choose where to shop by image and design",
+     "any": [
+      "image",
+      "images",
+      "design",
+      "where to shop"
+     ]
+    }
+   ],
+   "answer": "Consumers decide where to shop based on 'images' and design, and they buy into these social distinctions.",
+   "src": "HRM Lecture 8"
+  },
+  {
+   "id": "gl_def",
+   "topic": "global",
+   "level": 1,
+   "ask": "Define globalisation.",
+   "need": [
+    {
+     "idea": "international economic integration",
+     "any": [
+      "integration",
+      "integrated",
+      "economic",
+      "connected"
+     ]
+    },
+    {
+     "idea": "buying and selling across the world",
+     "any": [
+      "world",
+      "global",
+      "across borders",
+      "international",
+      "worldwide"
+     ]
+    }
+   ],
+   "answer": "A process of international economic integration: a shift from national and regional markets to a global system where people and organisations can buy and sell goods and services across the world easily.",
+   "src": "HRM Lecture 10",
+   "min": 1,
+   "next": [
+    "gl_causes"
+   ]
+  },
+  {
+   "id": "gl_causes",
+   "topic": "global",
+   "level": 1,
+   "ask": "What are the two causes of globalisation in Lecture 10?",
+   "need": [
+    {
+     "idea": "technology",
+     "any": [
+      "technology",
+      "technological",
+      "tech"
+     ]
+    },
+    {
+     "idea": "government action",
+     "any": [
+      "government",
+      "governments",
+      "policy",
+      "policies"
+     ]
+    }
+   ],
+   "answer": "Technology and government action.",
+   "src": "HRM Lecture 10",
+   "next": [
+    "gl_tech",
+    "gl_gov"
+   ]
+  },
+  {
+   "id": "gl_tech",
+   "topic": "global",
+   "level": 2,
+   "ask": "What are the two main technology drivers of globalisation?",
+   "need": [
+    {
+     "idea": "transportation",
+     "any": [
+      "transport",
+      "transportation"
+     ]
+    },
+    {
+     "idea": "ICTs",
+     "any": [
+      "ict",
+      "icts",
+      "communication",
+      "information",
+      "internet"
+     ]
+    }
+   ],
+   "answer": "Transportation, and information and communication technologies (ICTs).",
+   "src": "HRM Lecture 10"
+  },
+  {
+   "id": "gl_gov",
+   "topic": "global",
+   "level": 2,
+   "ask": "Give two government actions that drove globalisation.",
+   "need": [
+    {
+     "idea": "liberalising trade",
+     "any": [
+      "liberalisation",
+      "liberalise",
+      "liberalization",
+      "free trade",
+      "liberal"
+     ]
+    },
+    {
+     "idea": "removing exchange controls and tariffs",
+     "any": [
+      "tariff",
+      "tariffs",
+      "exchange controls",
+      "barriers"
+     ]
+    },
+    {
+     "idea": "international standardisation",
+     "any": [
+      "standardisation",
+      "standardization",
+      "standards",
+      "standardise"
+     ]
+    },
+    {
+     "idea": "policies promoting integration",
+     "any": [
+      "integration",
+      "promoting"
+     ]
+    }
+   ],
+   "answer": "Liberalisation of global trade, reducing or removing foreign exchange controls and tariff barriers, more international standardisation, and policies promoting free trade and integration.",
+   "src": "HRM Lecture 10",
+   "min": 2
+  },
+  {
+   "id": "gl_ihrm",
+   "topic": "global",
+   "level": 1,
+   "ask": "Define international HRM (IHRM).",
+   "need": [
+    {
+     "idea": "how multinational companies manage people",
+     "any": [
+      "multinational",
+      "multinationals",
+      "mnc",
+      "mncs",
+      "companies"
+     ]
+    },
+    {
+     "idea": "across international boundaries",
+     "any": [
+      "international",
+      "boundaries",
+      "borders",
+      "countries",
+      "worldwide"
+     ]
+    }
+   ],
+   "answer": "The process by which multinational companies (MNCs) manage people across international boundaries.",
+   "src": "HRM Lecture 10",
+   "next": [
+    "gl_expat"
+   ]
+  },
+  {
+   "id": "gl_expat",
+   "topic": "global",
+   "level": 2,
+   "ask": "Is IHRM just about managing expatriates?",
+   "need": [
+    {
+     "idea": "no: it's the worldwide management of all people",
+     "any": [
+      "worldwide",
+      "all",
+      "everyone",
+      "not just",
+      "not only",
+      "no"
+     ]
+    }
+   ],
+   "answer": "No. It involves the worldwide management of people, not just of expatriates.",
+   "src": "HRM Lecture 10"
+  },
+  {
+   "id": "gl_complex",
+   "topic": "global",
+   "level": 2,
+   "ask": "Give two complexities of IHRM.",
+   "need": [
+    {
+     "idea": "different cultures and institutions across borders",
+     "any": [
+      "culture",
+      "cultures",
+      "institutions",
+      "boundaries",
+      "borders"
+     ]
+    },
+    {
+     "idea": "a diverse workforce",
+     "any": [
+      "diverse",
+      "diversity"
+     ]
+    },
+    {
+     "idea": "how far to align subsidiaries with the parent",
+     "any": [
+      "align",
+      "subsidiary",
+      "subsidiaries",
+      "parent"
+     ]
+    },
+    {
+     "idea": "centralised vs decentralised decisions",
+     "any": [
+      "centralised",
+      "decentralised",
+      "centralized",
+      "decentralized"
+     ]
+    },
+    {
+     "idea": "managing expatriates",
+     "any": [
+      "expatriate",
+      "expatriates",
+      "repatriation",
+      "expat"
+     ]
+    },
+    {
+     "idea": "broader HR expertise needed",
+     "any": [
+      "expertise",
+      "broader"
+     ]
+    }
+   ],
+   "answer": "Different cultures and institutions across borders, a diverse workforce, how far to align subsidiaries' HR with the parent company, balancing centralised and decentralised decisions, managing expatriates (selection, training, pay, adjustment, repatriation), and needing broader expertise.",
+   "src": "HRM Lecture 10",
+   "min": 2
+  },
+  {
+   "id": "st_three",
+   "topic": "staffing",
+   "level": 1,
+   "ask": "Name the three approaches to structuring international organisations.",
+   "need": [
+    [
+     "ethnocentric",
+     "ethno"
+    ],
+    [
+     "polycentric",
+     "poly"
+    ],
+    [
+     "geocentric",
+     "geo"
+    ]
+   ],
+   "answer": "Ethnocentric, polycentric and geocentric.",
+   "src": "HRM Lecture 10",
+   "min": 3,
+   "next": [
+    "st_ethno",
+    "st_poly",
+    "st_geo"
+   ]
+  },
+  {
+   "id": "st_ethno",
+   "topic": "staffing",
+   "level": 1,
+   "ask": "Which approach uses the same HRM practices in foreign subsidiaries as in the home country?",
+   "need": [
+    [
+     "ethnocentric"
+    ]
+   ],
+   "answer": "The ethnocentric approach.",
+   "src": "HRM Lecture 10",
+   "traps": [
+    {
+     "any": [
+      "polycentric"
+     ],
+     "why": "Polycentric follows local practice. Exporting home-country practices is ethnocentric.",
+     "skill": "centric",
+     "veto": true
+    },
+    {
+     "any": [
+      "geocentric"
+     ],
+     "why": "Geocentric hires the best person from anywhere. Home-country practices abroad is ethnocentric.",
+     "skill": "centric",
+     "veto": true
+    }
+   ],
+   "next": [
+    "st_ethno_why"
+   ]
+  },
+  {
+   "id": "st_ethno_why",
+   "topic": "staffing",
+   "level": 2,
+   "ask": "Why might a firm take the ethnocentric approach?",
+   "need": [
+    {
+     "idea": "the people sent understand the company's ethos, products and technology",
+     "any": [
+      "ethos",
+      "products",
+      "technology",
+      "understand",
+      "understanding"
+     ]
+    },
+    {
+     "idea": "there's a shortage of skilled local staff",
+     "any": [
+      "shortage",
+      "lack",
+      "skilled",
+      "experienced"
+     ]
+    }
+   ],
+   "answer": "The people appointed fully understand the company ethos, products and technology, which may be essential where there's a shortage of skilled, experienced local personnel.",
+   "src": "HRM Lecture 10",
+   "min": 1
+  },
+  {
+   "id": "st_poly",
+   "topic": "staffing",
+   "level": 1,
+   "ask": "Which approach follows the practices of the country the firm is locating in and employs locals?",
+   "need": [
+    [
+     "polycentric"
+    ]
+   ],
+   "answer": "The polycentric approach.",
+   "src": "HRM Lecture 10",
+   "traps": [
+    {
+     "any": [
+      "ethnocentric"
+     ],
+     "why": "Ethnocentric uses home-country practices. Following local practice with local staff is polycentric.",
+     "skill": "centric",
+     "veto": true
+    },
+    {
+     "any": [
+      "geocentric"
+     ],
+     "why": "Geocentric hires from anywhere. Following local practice with local staff is polycentric.",
+     "skill": "centric",
+     "veto": true
+    }
+   ],
+   "next": [
+    "st_poly_adv"
+   ]
+  },
+  {
+   "id": "st_poly_adv",
+   "topic": "staffing",
+   "level": 2,
+   "ask": "Give an advantage of polycentric staffing.",
+   "need": [
+    {
+     "idea": "locals know the culture, language and ways of business",
+     "any": [
+      "culture",
+      "language",
+      "familiar",
+      "local knowledge",
+      "ways of doing business"
+     ]
+    },
+    {
+     "idea": "they already have useful contacts",
+     "any": [
+      "contacts",
+      "network",
+      "connections"
+     ]
+    }
+   ],
+   "answer": "Local staff are familiar with the culture, language and ways of doing business, and probably already have useful contacts.",
+   "src": "HRM Lecture 10",
+   "min": 1,
+   "next": [
+    "st_poly_risk"
+   ]
+  },
+  {
+   "id": "st_poly_risk",
+   "topic": "staffing",
+   "level": 3,
+   "ask": "What's the risk if polycentric staffing becomes widespread?",
+   "need": [
+    {
+     "idea": "HQ's social understanding and cultural awareness of the subsidiaries weakens",
+     "any": [
+      "hq",
+      "headquarters",
+      "head office",
+      "less effective",
+      "awareness",
+      "understanding"
+     ]
+    }
+   ],
+   "answer": "HQ's social understanding and cultural awareness become increasingly less effective in relation to the subsidiaries.",
+   "src": "HRM Lecture 10"
+  },
+  {
+   "id": "st_mix",
+   "topic": "staffing",
+   "level": 3,
+   "ask": "Which countries' companies tend to 'mix and match', taking the best from each culture?",
+   "need": [
+    {
+     "idea": "British",
+     "any": [
+      "british",
+      "uk",
+      "britain"
+     ]
+    },
+    {
+     "idea": "Japanese",
+     "any": [
+      "japanese",
+      "japan"
+     ]
+    }
+   ],
+   "answer": "British and Japanese companies.",
+   "src": "HRM Lecture 10"
+  },
+  {
+   "id": "st_geo",
+   "topic": "staffing",
+   "level": 1,
+   "ask": "Which approach hires the appropriate person from anywhere in the group or outside it?",
+   "need": [
+    [
+     "geocentric"
+    ]
+   ],
+   "answer": "The geocentric approach.",
+   "src": "HRM Lecture 10",
+   "traps": [
+    {
+     "any": [
+      "polycentric"
+     ],
+     "why": "Polycentric employs locals. Hiring the right person from anywhere is geocentric.",
+     "skill": "centric",
+     "veto": true
+    },
+    {
+     "any": [
+      "ethnocentric"
+     ],
+     "why": "Ethnocentric sends home-country practices out. Hiring from anywhere is geocentric.",
+     "skill": "centric",
+     "veto": true
+    }
+   ],
+   "next": [
+    "st_geo_when"
+   ]
+  },
+  {
+   "id": "st_geo_when",
+   "topic": "staffing",
+   "level": 2,
+   "ask": "When does the geocentric approach usually work?",
+   "need": [
+    {
+     "idea": "in a mature, large business",
+     "any": [
+      "mature",
+      "large",
+      "big"
+     ]
+    },
+    {
+     "idea": "with great international experience",
+     "any": [
+      "experience",
+      "international"
+     ]
+    }
+   ],
+   "answer": "Usually only in a mature, large business with great international experience.",
+   "src": "HRM Lecture 10",
+   "min": 1,
+   "next": [
+    "st_geo_ex"
+   ]
+  },
+  {
+   "id": "st_geo_ex",
+   "topic": "staffing",
+   "level": 3,
+   "ask": "In which industry is the geocentric approach common, according to Lecture 10?",
+   "need": [
+    [
+     "hospitality",
+     "hotel",
+     "hotels"
+    ]
+   ],
+   "answer": "The international hospitality industry (hotel managers from neither the HQ country nor the host country).",
+   "src": "HRM Lecture 10"
+  },
+  {
+   "id": "st_id_ethno",
+   "topic": "staffing",
+   "level": 3,
+   "ask": "Which approach is this?",
+   "need": [
+    [
+     "ethnocentric"
+    ]
+   ],
+   "answer": "Ethnocentric.",
+   "src": "HRM Lecture 10",
+   "apply": "A US firm opens a factory in Vietnam and sends American managers to run it with exactly the same HR policies as at home. Which approach?",
+   "traps": [
+    {
+     "any": [
+      "polycentric",
+      "geocentric"
+     ],
+     "why": "Home-country managers and home-country policies abroad is the ethnocentric approach.",
+     "skill": "centric",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "st_id_poly",
+   "topic": "staffing",
+   "level": 3,
+   "ask": "Which approach is this?",
+   "need": [
+    [
+     "polycentric"
+    ]
+   ],
+   "answer": "Polycentric.",
+   "src": "HRM Lecture 10",
+   "apply": "A Scottish company opening in Brazil hires Brazilian managers and follows Brazilian HR practices. Which approach?",
+   "traps": [
+    {
+     "any": [
+      "ethnocentric",
+      "geocentric"
+     ],
+     "why": "Local managers and local practices is the polycentric approach.",
+     "skill": "centric",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "st_id_geo",
+   "topic": "staffing",
+   "level": 3,
+   "ask": "Which approach is this?",
+   "need": [
+    [
+     "geocentric"
+    ]
+   ],
+   "answer": "Geocentric.",
+   "src": "HRM Lecture 10",
+   "apply": "A hotel group headquartered in France runs its Dubai hotel with an Irish general manager chosen as the best person in the group. Which approach?",
+   "traps": [
+    {
+     "any": [
+      "ethnocentric",
+      "polycentric"
+     ],
+     "why": "The manager is from neither the HQ country nor the host country: the best person from anywhere is geocentric.",
+     "skill": "centric",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "in_four",
+   "topic": "intl",
+   "level": 1,
+   "ask": "Give two HR limitations in international organisations from Lecture 10.",
+   "need": [
+    {
+     "idea": "ethics and CSR",
+     "any": [
+      "ethics",
+      "ethical",
+      "csr",
+      "social responsibility"
+     ]
+    },
+    {
+     "idea": "pay and benefits",
+     "any": [
+      "pay",
+      "benefits"
+     ]
+    },
+    {
+     "idea": "trade unions",
+     "any": [
+      "union",
+      "unions"
+     ]
+    },
+    {
+     "idea": "training and development",
+     "any": [
+      "training",
+      "development"
+     ]
+    }
+   ],
+   "answer": "Ethics and corporate social responsibility, pay and benefits, trade unions, and training and development.",
+   "src": "HRM Lecture 10",
+   "min": 2
+  },
+  {
+   "id": "in_ethics",
+   "topic": "intl",
+   "level": 2,
+   "ask": "Why is ethics a challenge for international HR?",
+   "need": [
+    {
+     "idea": "ethical standards vary across countries and cultures",
+     "any": [
+      "vary",
+      "varies",
+      "different",
+      "differ",
+      "countries",
+      "cultures"
+     ]
+    }
+   ],
+   "answer": "Ethical standards vary across countries and cultures: practices seen as unethical in the UK may be accepted or expected elsewhere.",
+   "src": "HRM Lecture 10",
+   "next": [
+    "in_ethics_ex"
+   ]
+  },
+  {
+   "id": "in_ethics_ex",
+   "topic": "intl",
+   "level": 2,
+   "ask": "Give two practices that are accepted in some countries but seen as unethical in the UK.",
+   "need": [
+    {
+     "idea": "bribery and gift-giving",
+     "any": [
+      "bribery",
+      "bribe",
+      "bribes",
+      "gift",
+      "gifts"
+     ]
+    },
+    {
+     "idea": "hiring family connections",
+     "any": [
+      "family",
+      "familial",
+      "relatives",
+      "nepotism"
+     ]
+    },
+    {
+     "idea": "favouring groups in recruitment",
+     "any": [
+      "favouring",
+      "favoring",
+      "favour",
+      "favor"
+     ]
+    },
+    {
+     "idea": "child labour",
+     "any": [
+      "child",
+      "children"
+     ]
+    },
+    {
+     "idea": "gender inequality in pay and opportunities",
+     "any": [
+      "gender",
+      "women"
+     ]
+    }
+   ],
+   "answer": "Bribery and gift-giving, hiring familial connections, favouring certain groups in recruitment, child labour, and gender inequality in pay and opportunities.",
+   "src": "HRM Lecture 10",
+   "min": 2
+  },
+  {
+   "id": "in_pay",
+   "topic": "intl",
+   "level": 2,
+   "ask": "Why is setting expatriate pay complex?",
+   "need": [
+    {
+     "idea": "must be attractive enough to take the overseas post",
+     "any": [
+      "attract",
+      "competitive",
+      "persuade",
+      "sway",
+      "encourage",
+      "take overseas"
+     ]
+    },
+    {
+     "idea": "without discouraging their return",
+     "any": [
+      "return",
+      "come back",
+      "coming back",
+      "repatriation"
+     ]
+    }
+   ],
+   "answer": "It has to be competitive enough to persuade people to take overseas posts without discouraging them from coming back.",
+   "src": "HRM Lecture 10",
+   "next": [
+    "in_equal"
+   ]
+  },
+  {
+   "id": "in_equal",
+   "topic": "intl",
+   "level": 3,
+   "ask": "Why is global equal pay unrealistic?",
+   "need": [
+    {
+     "idea": "living standards and labour markets vary between countries",
+     "any": [
+      "living standards",
+      "cost of living",
+      "labour markets",
+      "labor markets",
+      "vary",
+      "differ",
+      "different"
+     ]
+    }
+   ],
+   "answer": "Local living standards and labour markets vary, so global equal pay is unrealistic.",
+   "src": "HRM Lecture 10"
+  },
+  {
+   "id": "in_unions",
+   "topic": "intl",
+   "level": 2,
+   "ask": "Give an example from Lecture 10 of how trade union influence varies by country.",
+   "need": [
+    {
+     "idea": "strong in Germany",
+     "any": [
+      "germany",
+      "german"
+     ]
+    },
+    {
+     "idea": "weaker in the USA",
+     "any": [
+      "usa",
+      "us",
+      "america",
+      "american"
+     ]
+    }
+   ],
+   "answer": "Unions are strong in Germany and weaker in the USA.",
+   "src": "HRM Lecture 10",
+   "min": 1
+  },
+  {
+   "id": "in_union_hr",
+   "topic": "intl",
+   "level": 3,
+   "ask": "Give two ways trade unions complicate international HR.",
+   "need": [
+    {
+     "idea": "they affect pay, benefits and conditions",
+     "any": [
+      "pay",
+      "benefits",
+      "conditions"
+     ]
+    },
+    {
+     "idea": "collective bargaining under different labour laws",
+     "any": [
+      "collective bargaining",
+      "bargaining",
+      "labour laws",
+      "labor laws",
+      "laws"
+     ]
+    },
+    {
+     "idea": "balancing global policies with local union agreements",
+     "any": [
+      "local",
+      "global",
+      "balance",
+      "balancing",
+      "agreements"
+     ]
+    }
+   ],
+   "answer": "They affect HR policies on pay, benefits and conditions; collective bargaining is harder across different labour laws; and global policies must be balanced with local union agreements.",
+   "src": "HRM Lecture 10",
+   "min": 2
+  },
+  {
+   "id": "in_training",
+   "topic": "intl",
+   "level": 2,
+   "ask": "Give two challenges for training and development across countries.",
+   "need": [
+    {
+     "idea": "varied skills, learning preferences and expectations",
+     "any": [
+      "skills",
+      "learning preferences",
+      "expectations",
+      "varied"
+     ]
+    },
+    {
+     "idea": "must be culturally appropriate",
+     "any": [
+      "culturally",
+      "cultural",
+      "local norms",
+      "appropriate"
+     ]
+    },
+    {
+     "idea": "multiple languages and interpreters add time and cost",
+     "any": [
+      "language",
+      "languages",
+      "interpreter",
+      "interpreters",
+      "cost"
+     ]
+    },
+    {
+     "idea": "standardisation vs localisation",
+     "any": [
+      "standardisation",
+      "standardization",
+      "localisation",
+      "localization",
+      "customised",
+      "customized"
+     ]
+    },
+    {
+     "idea": "trainers must travel",
+     "any": [
+      "travel",
+      "trainers"
+     ]
+    }
+   ],
+   "answer": "Staff have varied skills, learning preferences and expectations; training must be culturally appropriate; several languages may need interpreters, adding time and cost; firms must decide what is standardised vs localised; and trainers must travel.",
+   "src": "HRM Lecture 10",
+   "min": 2
+  },
+  {
+   "id": "in_div",
+   "topic": "intl",
+   "level": 1,
+   "ask": "Global diversity in HRM practice comes from two kinds of variation. Name them.",
+   "need": [
+    {
+     "idea": "institutional",
+     "any": [
+      "institutional",
+      "institution",
+      "institutions"
+     ]
+    },
+    {
+     "idea": "cultural",
+     "any": [
+      "cultural",
+      "culture"
+     ]
+    }
+   ],
+   "answer": "Institutional variations and cultural variations.",
+   "src": "HRM Lecture 10",
+   "next": [
+    "in_inst",
+    "in_cult"
+   ]
+  },
+  {
+   "id": "in_inst",
+   "topic": "intl",
+   "level": 2,
+   "ask": "Give an example of an institutional variation HR must deal with.",
+   "need": [
+    {
+     "idea": "labour laws, tax and employment regulation",
+     "any": [
+      "law",
+      "laws",
+      "tax",
+      "taxation",
+      "regulation",
+      "regulations",
+      "legal"
+     ]
+    },
+    {
+     "idea": "wage levels, labour markets and cost of living",
+     "any": [
+      "wage",
+      "wages",
+      "labour market",
+      "cost of living"
+     ]
+    }
+   ],
+   "answer": "Local labour laws, taxation and employment regulations, and local wage levels, labour markets and cost of living.",
+   "src": "HRM Lecture 10",
+   "min": 1
+  },
+  {
+   "id": "in_cult",
+   "topic": "intl",
+   "level": 2,
+   "ask": "What do cultural variations affect, according to Lecture 10?",
+   "need": [
+    {
+     "idea": "management styles",
+     "any": [
+      "management style",
+      "management styles",
+      "managing"
+     ]
+    },
+    {
+     "idea": "motivation",
+     "any": [
+      "motivation",
+      "motivate"
+     ]
+    },
+    {
+     "idea": "communication",
+     "any": [
+      "communication",
+      "communicate"
+     ]
+    },
+    {
+     "idea": "employee expectations",
+     "any": [
+      "expectations",
+      "expect"
+     ]
+    }
+   ],
+   "answer": "Values, norms and beliefs affect management styles, motivation, communication and employee expectations.",
+   "src": "HRM Lecture 10",
+   "min": 2,
+   "next": [
+    "in_cult_adapt"
+   ]
+  },
+  {
+   "id": "in_cult_adapt",
+   "topic": "intl",
+   "level": 3,
+   "ask": "How should HR strategy respond to cultural variation?",
+   "need": [
+    {
+     "idea": "adapt to the local cultural context",
+     "any": [
+      "adapt",
+      "adapted",
+      "local",
+      "localise",
+      "tailor"
+     ]
+    },
+    {
+     "idea": "while staying aligned with global goals",
+     "any": [
+      "global",
+      "aligned",
+      "alignment",
+      "organisation's goals"
+     ]
+    }
+   ],
+   "answer": "Adapt HR strategies to local cultural contexts while keeping them aligned with the organisation's global goals.",
+   "src": "HRM Lecture 10"
+  },
+  {
+   "id": "in_type_id",
+   "topic": "intl",
+   "level": 3,
+   "ask": "Which kind of variation is this?",
+   "need": [
+    [
+     "institutional"
+    ]
+   ],
+   "answer": "An institutional variation.",
+   "src": "HRM Lecture 10",
+   "apply": "A firm's Paris office must follow French limits on working hours and pay French employment taxes. Is that an institutional or a cultural variation?",
+   "traps": [
+    {
+     "any": [
+      "cultural"
+     ],
+     "why": "Laws, taxes and regulation are institutional. Values, norms and beliefs are cultural.",
+     "skill": "variation",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "tr_smart",
+   "topic": "smart",
+   "level": 1,
+   "ask": "Help them turn it into a better objective: which two SMART words is it missing most?",
+   "need": [
+    [
+     "measurable",
+     "measureable",
+     "specific"
+    ],
+    [
+     "timely",
+     "time bound",
+     "deadline",
+     "attainable",
+     "relevant"
+    ]
+   ],
+   "answer": "It isn't Measurable (how much?) or Timely (by when?); a SMART target would say how much, and by when.",
+   "src": "HRM Lecture 5",
+   "min": 1,
+   "npc": "My boss says my target this year is 'farm better'. That's not much of a target, is it?",
+   "on": [
+    "trade:farmer",
+    "trade:any"
+   ]
+  },
+  {
+   "id": "tr_keeper",
+   "topic": "appraisal",
+   "level": 2,
+   "ask": "Explain what this kind of review is checking.",
+   "need": [
+    {
+     "idea": "would they fight to keep you if you left",
+     "any": [
+      "fight",
+      "keep",
+      "left",
+      "leave",
+      "keeper"
+     ]
+    }
+   ],
+   "answer": "That's like Netflix's Keeper Test: if you left tomorrow, would they fight to keep you? If not, they'd part ways.",
+   "src": "HRM Lecture 5",
+   "npc": "My guild master asked: 'If Bram quit tomorrow, would we fight to keep him?' What on earth is that about?",
+   "on": [
+    "trade:any"
+   ]
+  },
+  {
+   "id": "tr_360",
+   "topic": "appraisal",
+   "level": 1,
+   "ask": "Tell them what this kind of appraisal is called.",
+   "need": [
+    [
+     "360",
+     "multi rater",
+     "multi source",
+     "multisource"
+    ]
+   ],
+   "answer": "It's 360-degree feedback: data from a variety of sources, not just your line manager.",
+   "src": "HRM Lecture 5",
+   "npc": "This year everyone I work with, my boss, my apprentices and even customers, is rating me. What's that called?",
+   "on": [
+    "trade:any"
+   ]
+  },
+  {
+   "id": "tr_pm_dev",
+   "topic": "pm",
+   "level": 1,
+   "ask": "Tell the villager which purpose of performance management this is.",
+   "need": [
+    [
+     "development",
+     "developmental"
+    ]
+   ],
+   "answer": "That's the development purpose: needs, training and an action plan.",
+   "src": "HRM Lecture 5",
+   "npc": "My review was all about what I need to learn and which training to go on. No talk of pay at all! What's that for?",
+   "on": [
+    "trade:any"
+   ],
+   "traps": [
+    {
+     "any": [
+      "management",
+      "managerial"
+     ],
+     "why": "No pay or promotion decisions were made: needs and training are the development purpose.",
+     "skill": "purposes",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "tr_forced",
+   "topic": "methods",
+   "level": 2,
+   "ask": "Name the appraisal method they're describing.",
+   "need": [
+    [
+     "forced distribution",
+     "forced ranking",
+     "forced"
+    ]
+   ],
+   "answer": "That's the forced distribution method (a comparative approach).",
+   "src": "HRM Lecture 5",
+   "npc": "My boss says exactly 10% of us must be rated 'poor' this year, however well we all do. What is this method?",
+   "on": [
+    "trade:librarian",
+    "trade:any"
+   ]
+  },
+  {
+   "id": "tr_prp",
+   "topic": "prp",
+   "level": 2,
+   "ask": "Which kind of PRP is this, and what's a known downside?",
+   "need": [
+    {
+     "idea": "merit-based",
+     "any": [
+      "merit"
+     ]
+    },
+    {
+     "idea": "it's subjective / lacks transparency",
+     "any": [
+      "subjective",
+      "transparency",
+      "transparent",
+      "judgement",
+      "judgment",
+      "unfair"
+     ]
+    }
+   ],
+   "answer": "That's merit-based PRP: it relies on your superior's judgement, so it's subjective and can lack transparency.",
+   "src": "HRM Lecture 7",
+   "npc": "My pay rise depends on whether the master smith thinks I've done well. It feels like a coin toss!",
+   "on": [
+    "trade:armorer",
+    "trade:weaponsmith",
+    "trade:toolsmith",
+    "trade:any"
+   ]
+  },
+  {
+   "id": "tr_market",
+   "topic": "pay",
+   "level": 1,
+   "ask": "Tell them which way of setting base pay this is.",
+   "need": [
+    [
+     "market",
+     "market rate",
+     "market rates"
+    ]
+   ],
+   "answer": "That's market rate analysis: pay based on what similar jobs get in the industry.",
+   "src": "HRM Lecture 7",
+   "npc": "We set wages by checking what other villages pay their fishermen. Is there a name for that?",
+   "on": [
+    "trade:fisherman",
+    "trade:any"
+   ]
+  },
+  {
+   "id": "tr_el",
+   "topic": "emotional",
+   "level": 2,
+   "ask": "Explain what they're doing, using the course term.",
+   "need": [
+    {
+     "idea": "surface acting",
+     "any": [
+      "surface"
+     ]
+    },
+    {
+     "idea": "it's emotional labour",
+     "any": [
+      "emotional labour",
+      "emotional labor",
+      "emotional"
+     ]
+    }
+   ],
+   "answer": "That's emotional labour, and faking the smile is surface acting.",
+   "src": "HRM Lecture 8",
+   "min": 1,
+   "npc": "I smile at every trader, even when I'm in a terrible mood. I'm basically faking it all day. Is that normal?",
+   "on": [
+    "trade:cleric",
+    "trade:any"
+   ],
+   "traps": [
+    {
+     "any": [
+      "deep"
+     ],
+     "why": "Faking a smile without feeling it is surface acting; deep acting is trying to really feel it.",
+     "skill": "acting",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "tr_look",
+   "topic": "aesthetic",
+   "level": 2,
+   "ask": "Name the issue and the law that covers it.",
+   "need": [
+    {
+     "idea": "lookism",
+     "any": [
+      "lookism",
+      "appearance",
+      "aesthetic labour"
+     ]
+    },
+    {
+     "idea": "Equality Act 2010",
+     "any": [
+      "equality act",
+      "equality"
+     ]
+    }
+   ],
+   "answer": "That's lookism, discrimination based on appearance (aesthetic labour); the Equality Act 2010 aims to stop it.",
+   "src": "HRM Lecture 8",
+   "min": 1,
+   "npc": "The new shop only hires villagers who 'look the part'. My cousin was turned down for his face. Is that allowed?",
+   "on": [
+    "trade:shepherd",
+    "trade:leatherworker",
+    "trade:any"
+   ]
+  },
+  {
+   "id": "tr_poly",
+   "topic": "staffing",
+   "level": 2,
+   "ask": "Which staffing approach would that be?",
+   "need": [
+    [
+     "polycentric"
+    ]
+   ],
+   "answer": "That's the polycentric approach: follow local practice and employ locals.",
+   "src": "HRM Lecture 10",
+   "npc": "We're opening a branch in the desert village. Should we just hire desert villagers who know the area and do things their way?",
+   "on": [
+    "trade:cartographer",
+    "trade:any"
+   ],
+   "traps": [
+    {
+     "any": [
+      "ethnocentric",
+      "geocentric"
+     ],
+     "why": "Hiring locals and following local ways is polycentric.",
+     "skill": "centric",
+     "veto": true
+    }
+   ]
+  },
+  {
+   "id": "tr_expat_pay",
+   "topic": "intl",
+   "level": 2,
+   "ask": "Explain what the pay offer has to balance.",
+   "need": [
+    {
+     "idea": "attractive enough to go",
+     "any": [
+      "attract",
+      "competitive",
+      "persuade",
+      "tempt",
+      "worth",
+      "take"
+     ]
+    },
+    {
+     "idea": "without discouraging return",
+     "any": [
+      "return",
+      "come back",
+      "coming back",
+      "stay"
+     ]
+    }
+   ],
+   "answer": "It must be competitive enough to persuade them to take the post, without discouraging them from coming back.",
+   "src": "HRM Lecture 10",
+   "npc": "We want to send our best mason to the snowy village for two years. How do we set his pay?",
+   "on": [
+    "trade:mason",
+    "trade:any"
+   ]
+  },
+  {
+   "id": "tr_reward",
+   "topic": "reward",
+   "level": 1,
+   "ask": "Give the three things reward systems are for.",
+   "need": [
+    {
+     "idea": "attract",
+     "any": [
+      "attract",
+      "recruit"
+     ]
+    },
+    {
+     "idea": "retain",
+     "any": [
+      "retain",
+      "keep"
+     ]
+    },
+    {
+     "idea": "motivate",
+     "any": [
+      "motivate",
+      "motivation"
+     ]
+    }
+   ],
+   "answer": "Reward systems exist to attract, retain and motivate staff.",
+   "src": "HRM Lecture 7",
+   "min": 3,
+   "npc": "Why should I give my workers free bread over winter? What's the point of rewards anyway?",
+   "on": [
+    "trade:butcher",
+    "trade:farmer",
+    "trade:any"
+   ]
+  }
+ ]
+}

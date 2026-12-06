@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "personnel",
+  "version": "${version}",
+  "name": "Personnel",
+  "description": "Revise Human Resource Management while you play: short typed recall questions from your HRM lecture notes (performance, reward, emotional and aesthetic labour, international HRM), tied to what just happened in your world.",
+  "authors": ["Frek"],
+  "license": "MIT",
+  "icon": "assets/personnel/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.personnel.Personnel"],
+    "client": ["dev.personnel.client.PersonnelClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

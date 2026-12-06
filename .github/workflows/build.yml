@@ -1,0 +1,21 @@
+name: build
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - run: chmod +x gradlew && ./gradlew build
+      - uses: actions/upload-artifact@v4
+        with: { name: personnel-mod, path: build/libs/*.jar }
+      # Also keep the latest jar on a 'jar' branch, so it can be fetched with plain git.
+      - if: github.event_name == 'push'
+        run: |
+          mkdir /tmp/out && cp build/libs/personnel-*.jar /tmp/out/ && rm -f /tmp/out/*-sources.jar
+          cd /tmp/out && git init -q -b jar && git add . \
+            && git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Jar from ${GITHUB_SHA::7} (${GITHUB_REF_NAME})" \
+            && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" jar

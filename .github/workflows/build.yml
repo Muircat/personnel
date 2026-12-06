@@ -13,9 +13,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: personnel-mod, path: build/libs/*.jar }
       # Also keep the latest jar on a 'jar' branch, so it can be fetched with plain git.
-      - if: github.event_name == 'push'
+      - if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |
           mkdir /tmp/out && cp build/libs/personnel-*.jar /tmp/out/ && rm -f /tmp/out/*-sources.jar
           cd /tmp/out && git init -q -b jar && git add . \
-            && git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Jar from ${GITHUB_SHA::7} (${GITHUB_REF_NAME})" \
+            && git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Jar from ${GITHUB_SHA::7}" \
             && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" jar
